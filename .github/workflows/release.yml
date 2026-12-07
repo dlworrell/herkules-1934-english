@@ -2,9 +2,9 @@ name: Release
 
 # Catylist ADR-0013 section 5. Dispatched by the owner with a version after
 # the release candidate pull request (fitment -> main) has merged. It
-# refuses unless every check on main's head passed, then parks at the
-# `release` environment until the owner approves. Only the approved job
-# creates the v<version> tag, which ADR-0006 makes immutable.
+# refuses unless every check run and commit status on main's head passed,
+# then parks at the `release` environment until the owner approves. Only the
+# approved job creates the v<version> tag, which ADR-0006 makes immutable.
 
 on:
   workflow_dispatch:
@@ -69,23 +69,34 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
+          RUN_ID: ${{ github.run_id }}
         run: |
           set -euo pipefail
           sha=$(git rev-parse HEAD)
+          # Check runs. This workflow's own jobs are left out by run id (their
+          # details_url is .../actions/runs/<run_id>/job/<id>), not by job name,
+          # so renaming a job cannot make the gate count its own unfinished run.
           runs=$(gh api --paginate "repos/$REPO/commits/$sha/check-runs?per_page=100" \
-            --jq '.check_runs[] | select(.name != "Verify main" and .name != "Publish (parks for owner approval)")
+            --jq '.check_runs[] | select((.details_url // "") | contains("/actions/runs/" + env.RUN_ID + "/") | not)
                   | [.name, .status, (.conclusion // "")] | @tsv')
-          if [ -z "$runs" ]; then
+          # Commit statuses (the older statuses API that some integrations use).
+          # The combined endpoint gives the latest state per context; each must
+          # be success. A commit with no statuses has nothing to refuse here.
+          statuses=$(gh api --paginate "repos/$REPO/commits/$sha/status?per_page=100" \
+            --jq '.statuses[] | [.context, "status", .state] | @tsv')
+          if [ -z "$runs$statuses" ]; then
             echo "::error::No check has run on main's head ($sha); nothing proves it is releasable."
             exit 1
           fi
-          bad=$(printf '%s\n' "$runs" | awk -F'\t' '$2 != "completed" || ($3 != "success" && $3 != "neutral" && $3 != "skipped")')
+          bad=$(printf '%s\n' "$runs" | awk -F'\t' 'NF && ($2 != "completed" || ($3 != "success" && $3 != "neutral" && $3 != "skipped"))'
+                printf '%s\n' "$statuses" | awk -F'\t' 'NF && $3 != "success"')
           if [ -n "$bad" ]; then
             echo "::error::Not every check on main's head ($sha) passed:"
             printf '%s\n' "$bad"
             exit 1
           fi
-          echo "All $(printf '%s\n' "$runs" | wc -l) checks on $sha passed." >> "$GITHUB_STEP_SUMMARY"
+          count=$(printf '%s\n%s\n' "$runs" "$statuses" | grep -c .)
+          echo "All $count checks and statuses on $sha passed." >> "$GITHUB_STEP_SUMMARY"
       - name: Record the tested commit
         id: target
         run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
