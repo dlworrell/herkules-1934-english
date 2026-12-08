@@ -26,6 +26,7 @@ jobs:
     name: Verify main
     runs-on: ubuntu-24.04
     permissions:
+      actions: read
       checks: read
       contents: read
     outputs:
@@ -73,11 +74,24 @@ jobs:
         run: |
           set -euo pipefail
           sha=$(git rev-parse HEAD)
-          # Check runs. This workflow's own jobs are left out by run id (their
-          # details_url is .../actions/runs/<run_id>/job/<id>), not by job name,
-          # so renaming a job cannot make the gate count its own unfinished run.
+          # Check runs. Every run of this Release workflow on this commit is
+          # left out, not only the current one. A dispatched run's jobs report
+          # check runs on main's head, so an earlier run that was refused (tag
+          # exists, ls-remote failed), rejected at the release environment or
+          # is still parked would otherwise make every later release of the
+          # same commit fail here. Runs are matched by run id (details_url is
+          # .../actions/runs/<run_id>/job/<id>), not by job name, so renaming a
+          # job cannot make the gate count its own runs. The current run is
+          # added explicitly in case the runs list lags.
+          workflow_id=$(gh api "repos/$REPO/actions/runs/$RUN_ID" --jq '.workflow_id')
+          own=$( { echo "$RUN_ID"
+                   gh api --paginate "repos/$REPO/actions/workflows/$workflow_id/runs?head_sha=$sha&per_page=100" \
+                     --jq '.workflow_runs[].id'; } | sort -u | tr '\n' ' ')
+          export RELEASE_RUNS=" $own"
           runs=$(gh api --paginate "repos/$REPO/commits/$sha/check-runs?per_page=100" \
-            --jq '.check_runs[] | select((.details_url // "") | contains("/actions/runs/" + env.RUN_ID + "/") | not)
+            --jq '.check_runs[]
+                  | select(((((.details_url // "") | capture("/actions/runs/(?<id>[0-9]+)/") | .id) // "") as $id
+                            | $id != "" and (env.RELEASE_RUNS | contains(" " + $id + " "))) | not)
                   | [.name, .status, (.conclusion // "")] | @tsv')
           # Commit statuses (the older statuses API that some integrations use).
           # The combined endpoint gives the latest state per context; each must
