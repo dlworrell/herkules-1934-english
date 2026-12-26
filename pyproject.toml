@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "HERKULES 1934 English Technical Edition project repository"
 requires-python = ">=3.11"
 dependencies = [
-    "engineering-docs-toolkit @ git+https://github.com/dlworrell/engineering-docs-toolkit.git"
+    "engineering-docs-toolkit @ git+https://github.com/dlworrell/engineering-docs-toolkit.git@362c92a7dc1b2935a6c8ec3400078dd222ea0035"
 ]
 
 [tool.setuptools]
