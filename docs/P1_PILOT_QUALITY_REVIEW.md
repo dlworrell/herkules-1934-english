@@ -44,7 +44,9 @@ Observed OCR/output artifacts include:
 
 The manual prints warnings and some torque values on yellow. Tesseract skipped that text without a message on 19 of the first 100 pages: 10, 21, 22, 26, 31, 32, 35, 52, 54 to 59, 65, 73, 75, 80 and 100. The reports did not show it, because they count only the text that was read.
 
-EDT now renders the pages in greyscale, and the pilot was run again. Reading each yellow area on its own gave 292 words (counting those of four letters or more, and values in kpm); the old import had 63 of them on those pages, and the new one has all 292. In exchange, a few words elsewhere are now read differently, among them `svetsade` on page 63 and `skovelhjul` on page 68. Pages 101 to 337 have not been imported.
+EDT now renders the pages in greyscale, and the pilot was run again. Reading each yellow area on its own gave 292 words (counting those of four letters or more, and values in kpm); across those 19 pages together, the old import had 63 of them and the new one has all 292. In exchange, a few words elsewhere are now read differently, among them `svetsade` on page 63 and `skovelhjul` on page 68. Pages 101 to 337 have not been imported.
+
+The new run also changed which prose pages are wrongly marked as mathematics. Page 12 is now a paragraph, but page 72 is now an equation. Pages 11, 13, 19, 25, 82 and 84 are marked as equations in both imports. The chapter check catches it only in chapter 2, pages 5 to 11, so check for it when another chapter is built.
 
 ## P1 remediation plan
 
