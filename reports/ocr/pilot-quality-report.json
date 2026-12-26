@@ -4,42 +4,43 @@
     {
       "slug": "Manual-HERKULES-2015-10-16-1",
       "source_pdf": "source/original/Manual-HERKULES-2015-10-16-1.pdf",
-      "sha256": "7d73771de4807f7268a0b0a7b708a0ca7d4b3782ff96e91c13c9149ca19bb2d5",
+      "sha256": "7b07c3c4c0783e0efb976c06af75462f038520194d4d8e9ed833298e5299f462",
       "page_range": {
         "start": 1,
         "end": 100
       },
       "page_count": 100,
       "node_count": 100,
-      "word_count": 11809,
-      "character_count": 79142,
+      "word_count": 12314,
+      "character_count": 82354,
       "empty_pages": [],
       "low_text_pages": [],
       "repeated_headers": {
-        "Rak 16-Cylinder": 51,
-        "Söderström - HERKULES 1934": 48,
-        "15 Söderström - HERKULES 1934": 3,
-        "» Söderström - HERKULES 1934": 4,
-        "MPR Rak 16-Cylinder": 42,
-        "po Söderström - HERKULES 1934": 7,
-        "s Söderström - HERKULES 1934": 10,
-        "pos Söderström - HERKULES 1934": 3,
-        "MprMrsn Rak 16-Cylinder": 3,
-        "est Söderström - HERKULES 1934": 6
+        "Rak 16-Cylinder": 44,
+        "Söderström - HERKULES 1934": 38,
+        "15 Söderström - HERKULES 1934": 4,
+        "MR Rak 16-Cylinder": 43,
+        "wu Söderström - HERKULES 1934": 10,
+        "s Söderström - HERKULES 1934": 16,
+        "» Söderström - HERKULES 1934": 5,
+        "Mrs Rak 16-Cylinder": 6,
+        "est Söderström - HERKULES 1934": 4,
+        "Port Rak 16-Cylinder": 3,
+        "- Söderström - HERKULES 1934": 4
       },
       "suspicious_lines": {
-        "lr": 2,
         ". - Ventilens sätesvinkel 44,52": 2,
         "«  Cylinderlockets sätesvinkel 452": 2,
         ". - Sätets bredd i Cylinderlocket 2mm": 2,
         "e  Ventilspel, såväl varm som kall motor 0,40 - 0,45mm": 2,
         ". - Förslitningstolerans Ventilspindel / Styrning: 0,15mm": 2,
         "e  Ventilspindel, tillåten förslitning Max 0,02mMmm": 2,
-        "ee Söderström - HERKULES 1934": 2,
-        "Söderström”s Motor Werkstad": 1,
+        "Söderström'”s Motor Werkstad": 1,
+        "lr": 1,
         "men jag har inte ”satt ihop fyra motorer\", jag har byggt en motor av": 1,
         "projekt senare har jag byggt... en helt orimligt läng automobilmotor.": 1,
         "göra det här..!": 1,
+        ". Söderström - HERKULES 1934": 1,
         "e Motor Typ Rak": 1,
         ".« Antal cylindrar 16": 1,
         ".« Cylindervolym, Liter 8,1": 1,
@@ -48,17 +49,17 @@
         ". Antal Distributorer 2": 1,
         "« Längd: Tryckplatta - Främre remskiva 2464 mm": 1,
         "e Vikt: Inkl. Kylfläkt, Dynamo, Svänghjul,": 1,
-        ". Söderström - HERKULES 1934": 1,
         "e Cylindrarna räknas från framändan av motorn med cylinder 1, mot": 1,
         "e Motorblock är märkta från framändan med första blocket som 1-4, andra": 1,
         "e Motorblocken har även bokstavsförkortningar vilka hänvisa till de platser": 1,
-        "Max. moment, kgm vid varv/min, (SAE) ....sssrsserssrss 16,5/3000 17/3500": 1,
+        "Typbeteckning «......ssssss SINNLSJ RIS DIA RR SKINS RI SSEAR B20A B20B": 1,
+        "Max. moment, kgm vid varv/min, (SAE) .....ssrssessrses 16,5/3000 17/3500": 1,
         ".« - Planad ovansida av Motorblock": 1,
         ".«  Planad undersida av Cylinderlock": 1,
         "e -Tunnare Cylinderlockspackning": 1,
         "e - Insugsventiler såsom B20B, alltså M44mm (Isf M42mm)": 1,
         ". 1:a dragningen, enligt ordning beskrivet nedan 3kpm +/-0,5 kpm": 1,
-        "e 2:a dragningen, 6kpm +/-0,5 kpm": 1,
+        ". 2:a dragningen, 6kpm +/-0,5 kpm": 1,
         ". 3:e dragningen, 9I9kpm +/-0,5 kpm": 1,
         "e - Cylinderlockspackning 1,2mm - KG-Trimning": 1,
         ". - Tätning mellan Cylinderlock och Mellanstycke - LocTite SI 5910": 1,
@@ -73,8 +74,8 @@
         {
           "page": 34,
           "nodes": 1,
-          "characters": 1030,
-          "words": 173,
+          "characters": 1031,
+          "words": 174,
           "lines": 23,
           "suspicious": 17,
           "headers": 2
@@ -91,7 +92,7 @@
         {
           "page": 38,
           "nodes": 1,
-          "characters": 642,
+          "characters": 641,
           "words": 101,
           "lines": 21,
           "suspicious": 13,
@@ -100,7 +101,7 @@
         {
           "page": 42,
           "nodes": 1,
-          "characters": 668,
+          "characters": 667,
           "words": 109,
           "lines": 23,
           "suspicious": 11,
@@ -109,7 +110,7 @@
         {
           "page": 33,
           "nodes": 1,
-          "characters": 936,
+          "characters": 935,
           "words": 135,
           "lines": 25,
           "suspicious": 11,
@@ -118,9 +119,9 @@
         {
           "page": 59,
           "nodes": 1,
-          "characters": 701,
-          "words": 134,
-          "lines": 18,
+          "characters": 814,
+          "words": 152,
+          "lines": 20,
           "suspicious": 10,
           "headers": 2
         },
@@ -136,8 +137,8 @@
         {
           "page": 70,
           "nodes": 1,
-          "characters": 943,
-          "words": 138,
+          "characters": 944,
+          "words": 139,
           "lines": 24,
           "suspicious": 9,
           "headers": 2
@@ -145,7 +146,7 @@
         {
           "page": 97,
           "nodes": 1,
-          "characters": 654,
+          "characters": 655,
           "words": 92,
           "lines": 18,
           "suspicious": 8,
@@ -154,8 +155,8 @@
         {
           "page": 41,
           "nodes": 1,
-          "characters": 756,
-          "words": 126,
+          "characters": 757,
+          "words": 127,
           "lines": 21,
           "suspicious": 8,
           "headers": 2
@@ -163,17 +164,17 @@
         {
           "page": 7,
           "nodes": 1,
-          "characters": 861,
-          "words": 124,
+          "characters": 863,
+          "words": 125,
           "lines": 23,
-          "suspicious": 8,
-          "headers": 2
+          "suspicious": 9,
+          "headers": 1
         },
         {
           "page": 27,
           "nodes": 1,
-          "characters": 1085,
-          "words": 157,
+          "characters": 1091,
+          "words": 159,
           "lines": 25,
           "suspicious": 8,
           "headers": 2
@@ -181,8 +182,8 @@
         {
           "page": 71,
           "nodes": 1,
-          "characters": 1176,
-          "words": 173,
+          "characters": 1182,
+          "words": 175,
           "lines": 29,
           "suspicious": 7,
           "headers": 2
@@ -190,25 +191,25 @@
         {
           "page": 67,
           "nodes": 1,
-          "characters": 1518,
-          "words": 215,
-          "lines": 31,
+          "characters": 1529,
+          "words": 218,
+          "lines": 32,
           "suspicious": 7,
           "headers": 2
         },
         {
           "page": 30,
           "nodes": 1,
-          "characters": 583,
-          "words": 83,
-          "lines": 21,
+          "characters": 579,
+          "words": 82,
+          "lines": 20,
           "suspicious": 6,
           "headers": 2
         },
         {
           "page": 29,
           "nodes": 1,
-          "characters": 711,
+          "characters": 710,
           "words": 106,
           "lines": 19,
           "suspicious": 6,
@@ -217,7 +218,7 @@
         {
           "page": 64,
           "nodes": 1,
-          "characters": 1168,
+          "characters": 1167,
           "words": 182,
           "lines": 25,
           "suspicious": 6,
@@ -226,35 +227,26 @@
         {
           "page": 55,
           "nodes": 1,
-          "characters": 1387,
-          "words": 196,
-          "lines": 26,
+          "characters": 1503,
+          "words": 216,
+          "lines": 29,
           "suspicious": 6,
           "headers": 2
         },
         {
           "page": 86,
           "nodes": 1,
-          "characters": 469,
+          "characters": 468,
           "words": 64,
           "lines": 15,
           "suspicious": 5,
           "headers": 2
         },
         {
-          "page": 57,
-          "nodes": 1,
-          "characters": 1137,
-          "words": 154,
-          "lines": 25,
-          "suspicious": 5,
-          "headers": 2
-        },
-        {
           "page": 28,
           "nodes": 1,
-          "characters": 1463,
-          "words": 204,
+          "characters": 1469,
+          "words": 206,
           "lines": 29,
           "suspicious": 5,
           "headers": 2
@@ -262,25 +254,25 @@
         {
           "page": 37,
           "nodes": 1,
-          "characters": 1592,
-          "words": 232,
-          "lines": 30,
+          "characters": 1597,
+          "words": 235,
+          "lines": 31,
           "suspicious": 5,
           "headers": 2
         },
         {
           "page": 39,
           "nodes": 1,
-          "characters": 291,
-          "words": 40,
-          "lines": 11,
+          "characters": 286,
+          "words": 39,
+          "lines": 10,
           "suspicious": 4,
           "headers": 2
         },
         {
           "page": 69,
           "nodes": 1,
-          "characters": 671,
+          "characters": 670,
           "words": 103,
           "lines": 35,
           "suspicious": 4,
@@ -289,9 +281,18 @@
         {
           "page": 95,
           "nodes": 1,
-          "characters": 920,
-          "words": 139,
-          "lines": 20,
+          "characters": 912,
+          "words": 137,
+          "lines": 19,
+          "suspicious": 4,
+          "headers": 2
+        },
+        {
+          "page": 13,
+          "nodes": 1,
+          "characters": 1052,
+          "words": 161,
+          "lines": 27,
           "suspicious": 4,
           "headers": 2
         }
@@ -300,7 +301,7 @@
         {
           "page": 1,
           "nodes": 1,
-          "characters": 90,
+          "characters": 91,
           "words": 12,
           "lines": 6,
           "suspicious": 1,
@@ -318,7 +319,7 @@
         {
           "page": 3,
           "nodes": 1,
-          "characters": 152,
+          "characters": 153,
           "words": 25,
           "lines": 7,
           "suspicious": 1,
@@ -330,7 +331,7 @@
           "characters": 1742,
           "words": 291,
           "lines": 34,
-          "suspicious": 4,
+          "suspicious": 3,
           "headers": 2
         },
         {
@@ -354,38 +355,38 @@
         {
           "page": 7,
           "nodes": 1,
-          "characters": 861,
-          "words": 124,
+          "characters": 863,
+          "words": 125,
           "lines": 23,
-          "suspicious": 8,
-          "headers": 2
+          "suspicious": 9,
+          "headers": 1
         },
         {
           "page": 8,
           "nodes": 1,
-          "characters": 2554,
-          "words": 387,
+          "characters": 2556,
+          "words": 388,
           "lines": 40,
           "suspicious": 0,
-          "headers": 2
+          "headers": 1
         },
         {
           "page": 9,
           "nodes": 1,
-          "characters": 1627,
+          "characters": 1628,
           "words": 256,
           "lines": 28,
-          "suspicious": 4,
-          "headers": 1
+          "suspicious": 3,
+          "headers": 2
         },
         {
           "page": 10,
           "nodes": 1,
-          "characters": 1289,
-          "words": 195,
-          "lines": 25,
+          "characters": 1477,
+          "words": 223,
+          "lines": 28,
           "suspicious": 0,
-          "headers": 1
+          "headers": 2
         },
         {
           "page": 11,
@@ -399,17 +400,17 @@
         {
           "page": 12,
           "nodes": 1,
-          "characters": 909,
-          "words": 124,
+          "characters": 919,
+          "words": 129,
           "lines": 19,
-          "suspicious": 1,
+          "suspicious": 2,
           "headers": 1
         },
         {
           "page": 13,
           "nodes": 1,
-          "characters": 1054,
-          "words": 162,
+          "characters": 1052,
+          "words": 161,
           "lines": 27,
           "suspicious": 4,
           "headers": 2
@@ -418,15 +419,15 @@
           "page": 14,
           "nodes": 1,
           "characters": 111,
-          "words": 17,
-          "lines": 5,
+          "words": 18,
+          "lines": 6,
           "suspicious": 0,
-          "headers": 1
+          "headers": 2
         },
         {
           "page": 15,
           "nodes": 1,
-          "characters": 833,
+          "characters": 832,
           "words": 125,
           "lines": 18,
           "suspicious": 0,
@@ -435,7 +436,7 @@
         {
           "page": 16,
           "nodes": 1,
-          "characters": 97,
+          "characters": 96,
           "words": 15,
           "lines": 5,
           "suspicious": 0,
@@ -444,8 +445,8 @@
         {
           "page": 17,
           "nodes": 1,
-          "characters": 874,
-          "words": 140,
+          "characters": 869,
+          "words": 139,
           "lines": 19,
           "suspicious": 0,
           "headers": 2
@@ -471,7 +472,7 @@
         {
           "page": 20,
           "nodes": 1,
-          "characters": 101,
+          "characters": 100,
           "words": 15,
           "lines": 5,
           "suspicious": 0,
@@ -480,18 +481,18 @@
         {
           "page": 21,
           "nodes": 1,
-          "characters": 1398,
-          "words": 183,
-          "lines": 29,
+          "characters": 1558,
+          "words": 205,
+          "lines": 30,
           "suspicious": 0,
-          "headers": 2
+          "headers": 1
         },
         {
           "page": 22,
           "nodes": 1,
-          "characters": 947,
-          "words": 149,
-          "lines": 25,
+          "characters": 1281,
+          "words": 201,
+          "lines": 36,
           "suspicious": 3,
           "headers": 2
         },
@@ -516,26 +517,26 @@
         {
           "page": 25,
           "nodes": 1,
-          "characters": 811,
-          "words": 118,
+          "characters": 814,
+          "words": 119,
           "lines": 18,
           "suspicious": 1,
-          "headers": 2
+          "headers": 1
         },
         {
           "page": 26,
           "nodes": 1,
-          "characters": 682,
-          "words": 120,
-          "lines": 22,
+          "characters": 978,
+          "words": 163,
+          "lines": 27,
           "suspicious": 0,
           "headers": 2
         },
         {
           "page": 27,
           "nodes": 1,
-          "characters": 1085,
-          "words": 157,
+          "characters": 1091,
+          "words": 159,
           "lines": 25,
           "suspicious": 8,
           "headers": 2
@@ -543,8 +544,8 @@
         {
           "page": 28,
           "nodes": 1,
-          "characters": 1463,
-          "words": 204,
+          "characters": 1469,
+          "words": 206,
           "lines": 29,
           "suspicious": 5,
           "headers": 2
@@ -552,7 +553,7 @@
         {
           "page": 29,
           "nodes": 1,
-          "characters": 711,
+          "characters": 710,
           "words": 106,
           "lines": 19,
           "suspicious": 6,
@@ -561,34 +562,34 @@
         {
           "page": 30,
           "nodes": 1,
-          "characters": 583,
-          "words": 83,
-          "lines": 21,
+          "characters": 579,
+          "words": 82,
+          "lines": 20,
           "suspicious": 6,
           "headers": 2
         },
         {
           "page": 31,
           "nodes": 1,
-          "characters": 1421,
-          "words": 201,
-          "lines": 27,
+          "characters": 1486,
+          "words": 210,
+          "lines": 28,
           "suspicious": 3,
           "headers": 2
         },
         {
           "page": 32,
           "nodes": 1,
-          "characters": 908,
-          "words": 122,
-          "lines": 19,
+          "characters": 1010,
+          "words": 137,
+          "lines": 21,
           "suspicious": 0,
           "headers": 2
         },
         {
           "page": 33,
           "nodes": 1,
-          "characters": 936,
+          "characters": 935,
           "words": 135,
           "lines": 25,
           "suspicious": 11,
@@ -597,8 +598,8 @@
         {
           "page": 34,
           "nodes": 1,
-          "characters": 1030,
-          "words": 173,
+          "characters": 1031,
+          "words": 174,
           "lines": 23,
           "suspicious": 17,
           "headers": 2
@@ -606,11 +607,11 @@
         {
           "page": 35,
           "nodes": 1,
-          "characters": 710,
-          "words": 108,
-          "lines": 17,
-          "suspicious": 1,
-          "headers": 1
+          "characters": 802,
+          "words": 121,
+          "lines": 19,
+          "suspicious": 0,
+          "headers": 2
         },
         {
           "page": 36,
@@ -624,16 +625,16 @@
         {
           "page": 37,
           "nodes": 1,
-          "characters": 1592,
-          "words": 232,
-          "lines": 30,
+          "characters": 1597,
+          "words": 235,
+          "lines": 31,
           "suspicious": 5,
           "headers": 2
         },
         {
           "page": 38,
           "nodes": 1,
-          "characters": 642,
+          "characters": 641,
           "words": 101,
           "lines": 21,
           "suspicious": 13,
@@ -642,16 +643,16 @@
         {
           "page": 39,
           "nodes": 1,
-          "characters": 291,
-          "words": 40,
-          "lines": 11,
+          "characters": 286,
+          "words": 39,
+          "lines": 10,
           "suspicious": 4,
           "headers": 2
         },
         {
           "page": 40,
           "nodes": 1,
-          "characters": 101,
+          "characters": 100,
           "words": 15,
           "lines": 5,
           "suspicious": 0,
@@ -660,8 +661,8 @@
         {
           "page": 41,
           "nodes": 1,
-          "characters": 756,
-          "words": 126,
+          "characters": 757,
+          "words": 127,
           "lines": 21,
           "suspicious": 8,
           "headers": 2
@@ -669,7 +670,7 @@
         {
           "page": 42,
           "nodes": 1,
-          "characters": 668,
+          "characters": 667,
           "words": 109,
           "lines": 23,
           "suspicious": 11,
@@ -679,7 +680,7 @@
           "page": 43,
           "nodes": 1,
           "characters": 787,
-          "words": 112,
+          "words": 113,
           "lines": 18,
           "suspicious": 0,
           "headers": 2
@@ -696,17 +697,17 @@
         {
           "page": 45,
           "nodes": 1,
-          "characters": 1145,
+          "characters": 1143,
           "words": 179,
           "lines": 29,
           "suspicious": 1,
-          "headers": 1
+          "headers": 2
         },
         {
           "page": 46,
           "nodes": 1,
-          "characters": 829,
-          "words": 121,
+          "characters": 824,
+          "words": 120,
           "lines": 26,
           "suspicious": 0,
           "headers": 2
@@ -714,16 +715,16 @@
         {
           "page": 47,
           "nodes": 1,
-          "characters": 473,
-          "words": 66,
-          "lines": 14,
+          "characters": 580,
+          "words": 85,
+          "lines": 17,
           "suspicious": 0,
-          "headers": 1
+          "headers": 2
         },
         {
           "page": 48,
           "nodes": 1,
-          "characters": 1247,
+          "characters": 1246,
           "words": 173,
           "lines": 29,
           "suspicious": 2,
@@ -732,7 +733,7 @@
         {
           "page": 49,
           "nodes": 1,
-          "characters": 1119,
+          "characters": 1122,
           "words": 172,
           "lines": 20,
           "suspicious": 0,
@@ -741,97 +742,97 @@
         {
           "page": 50,
           "nodes": 1,
-          "characters": 682,
+          "characters": 683,
           "words": 110,
-          "lines": 16,
+          "lines": 17,
           "suspicious": 1,
-          "headers": 1
+          "headers": 2
         },
         {
           "page": 51,
           "nodes": 1,
-          "characters": 749,
-          "words": 110,
-          "lines": 18,
+          "characters": 752,
+          "words": 111,
+          "lines": 19,
           "suspicious": 0,
           "headers": 2
         },
         {
           "page": 52,
           "nodes": 1,
-          "characters": 978,
-          "words": 137,
-          "lines": 24,
+          "characters": 1022,
+          "words": 142,
+          "lines": 23,
           "suspicious": 0,
           "headers": 2
         },
         {
           "page": 53,
           "nodes": 1,
-          "characters": 439,
-          "words": 64,
-          "lines": 10,
+          "characters": 443,
+          "words": 65,
+          "lines": 11,
           "suspicious": 0,
           "headers": 2
         },
         {
           "page": 54,
           "nodes": 1,
-          "characters": 305,
-          "words": 44,
-          "lines": 11,
-          "suspicious": 0,
-          "headers": 1
+          "characters": 821,
+          "words": 120,
+          "lines": 20,
+          "suspicious": 1,
+          "headers": 2
         },
         {
           "page": 55,
           "nodes": 1,
-          "characters": 1387,
-          "words": 196,
-          "lines": 26,
+          "characters": 1503,
+          "words": 216,
+          "lines": 29,
           "suspicious": 6,
           "headers": 2
         },
         {
           "page": 56,
           "nodes": 1,
-          "characters": 1182,
-          "words": 178,
-          "lines": 27,
-          "suspicious": 0,
+          "characters": 1332,
+          "words": 197,
+          "lines": 28,
+          "suspicious": 3,
           "headers": 2
         },
         {
           "page": 57,
           "nodes": 1,
-          "characters": 1137,
-          "words": 154,
+          "characters": 1227,
+          "words": 168,
           "lines": 25,
           "suspicious": 5,
-          "headers": 2
+          "headers": 1
         },
         {
           "page": 58,
           "nodes": 1,
-          "characters": 540,
-          "words": 81,
-          "lines": 15,
-          "suspicious": 2,
-          "headers": 1
+          "characters": 713,
+          "words": 111,
+          "lines": 22,
+          "suspicious": 3,
+          "headers": 2
         },
         {
           "page": 59,
           "nodes": 1,
-          "characters": 701,
-          "words": 134,
-          "lines": 18,
+          "characters": 814,
+          "words": 152,
+          "lines": 20,
           "suspicious": 10,
           "headers": 2
         },
         {
           "page": 60,
           "nodes": 1,
-          "characters": 101,
+          "characters": 100,
           "words": 15,
           "lines": 5,
           "suspicious": 0,
@@ -840,7 +841,7 @@
         {
           "page": 61,
           "nodes": 1,
-          "characters": 1440,
+          "characters": 1439,
           "words": 209,
           "lines": 26,
           "suspicious": 0,
@@ -849,25 +850,25 @@
         {
           "page": 62,
           "nodes": 1,
-          "characters": 348,
-          "words": 52,
-          "lines": 8,
+          "characters": 351,
+          "words": 53,
+          "lines": 9,
           "suspicious": 0,
           "headers": 2
         },
         {
           "page": 63,
           "nodes": 1,
-          "characters": 1495,
-          "words": 224,
-          "lines": 28,
+          "characters": 1478,
+          "words": 222,
+          "lines": 27,
           "suspicious": 0,
           "headers": 1
         },
         {
           "page": 64,
           "nodes": 1,
-          "characters": 1168,
+          "characters": 1167,
           "words": 182,
           "lines": 25,
           "suspicious": 6,
@@ -876,43 +877,43 @@
         {
           "page": 65,
           "nodes": 1,
-          "characters": 1273,
-          "words": 195,
-          "lines": 22,
-          "suspicious": 0,
+          "characters": 1552,
+          "words": 239,
+          "lines": 29,
+          "suspicious": 4,
           "headers": 2
         },
         {
           "page": 66,
           "nodes": 1,
-          "characters": 572,
-          "words": 89,
+          "characters": 575,
+          "words": 90,
           "lines": 14,
           "suspicious": 0,
-          "headers": 2
+          "headers": 1
         },
         {
           "page": 67,
           "nodes": 1,
-          "characters": 1518,
-          "words": 215,
-          "lines": 31,
+          "characters": 1529,
+          "words": 218,
+          "lines": 32,
           "suspicious": 7,
           "headers": 2
         },
         {
           "page": 68,
           "nodes": 1,
-          "characters": 362,
-          "words": 59,
-          "lines": 17,
+          "characters": 342,
+          "words": 56,
+          "lines": 15,
           "suspicious": 3,
           "headers": 2
         },
         {
           "page": 69,
           "nodes": 1,
-          "characters": 671,
+          "characters": 670,
           "words": 103,
           "lines": 35,
           "suspicious": 4,
@@ -921,8 +922,8 @@
         {
           "page": 70,
           "nodes": 1,
-          "characters": 943,
-          "words": 138,
+          "characters": 944,
+          "words": 139,
           "lines": 24,
           "suspicious": 9,
           "headers": 2
@@ -930,8 +931,8 @@
         {
           "page": 71,
           "nodes": 1,
-          "characters": 1176,
-          "words": 173,
+          "characters": 1182,
+          "words": 175,
           "lines": 29,
           "suspicious": 7,
           "headers": 2
@@ -939,18 +940,18 @@
         {
           "page": 72,
           "nodes": 1,
-          "characters": 1305,
+          "characters": 1303,
           "words": 180,
           "lines": 26,
           "suspicious": 3,
-          "headers": 2
+          "headers": 1
         },
         {
           "page": 73,
           "nodes": 1,
-          "characters": 340,
-          "words": 56,
-          "lines": 9,
+          "characters": 406,
+          "words": 65,
+          "lines": 10,
           "suspicious": 0,
           "headers": 2
         },
@@ -966,16 +967,16 @@
         {
           "page": 75,
           "nodes": 1,
-          "characters": 453,
-          "words": 67,
-          "lines": 13,
+          "characters": 503,
+          "words": 73,
+          "lines": 14,
           "suspicious": 2,
           "headers": 2
         },
         {
           "page": 76,
           "nodes": 1,
-          "characters": 101,
+          "characters": 100,
           "words": 15,
           "lines": 5,
           "suspicious": 0,
@@ -984,7 +985,7 @@
         {
           "page": 77,
           "nodes": 1,
-          "characters": 1699,
+          "characters": 1698,
           "words": 256,
           "lines": 31,
           "suspicious": 0,
@@ -1002,7 +1003,7 @@
         {
           "page": 79,
           "nodes": 1,
-          "characters": 1745,
+          "characters": 1742,
           "words": 255,
           "lines": 39,
           "suspicious": 0,
@@ -1011,18 +1012,18 @@
         {
           "page": 80,
           "nodes": 1,
-          "characters": 1133,
-          "words": 168,
+          "characters": 1271,
+          "words": 182,
           "lines": 26,
-          "suspicious": 1,
+          "suspicious": 0,
           "headers": 2
         },
         {
           "page": 81,
           "nodes": 1,
-          "characters": 166,
-          "words": 30,
-          "lines": 12,
+          "characters": 161,
+          "words": 29,
+          "lines": 11,
           "suspicious": 0,
           "headers": 2
         },
@@ -1047,16 +1048,16 @@
         {
           "page": 84,
           "nodes": 1,
-          "characters": 875,
-          "words": 125,
-          "lines": 30,
+          "characters": 887,
+          "words": 130,
+          "lines": 29,
           "suspicious": 0,
-          "headers": 2
+          "headers": 1
         },
         {
           "page": 85,
           "nodes": 1,
-          "characters": 136,
+          "characters": 134,
           "words": 21,
           "lines": 7,
           "suspicious": 0,
@@ -1065,7 +1066,7 @@
         {
           "page": 86,
           "nodes": 1,
-          "characters": 469,
+          "characters": 468,
           "words": 64,
           "lines": 15,
           "suspicious": 5,
@@ -1074,16 +1075,16 @@
         {
           "page": 87,
           "nodes": 1,
-          "characters": 415,
-          "words": 59,
-          "lines": 12,
+          "characters": 418,
+          "words": 60,
+          "lines": 13,
           "suspicious": 3,
           "headers": 2
         },
         {
           "page": 88,
           "nodes": 1,
-          "characters": 819,
+          "characters": 820,
           "words": 119,
           "lines": 18,
           "suspicious": 2,
@@ -1092,20 +1093,20 @@
         {
           "page": 89,
           "nodes": 1,
-          "characters": 561,
-          "words": 82,
-          "lines": 16,
+          "characters": 555,
+          "words": 81,
+          "lines": 15,
           "suspicious": 0,
           "headers": 2
         },
         {
           "page": 90,
           "nodes": 1,
-          "characters": 247,
+          "characters": 244,
           "words": 37,
-          "lines": 9,
+          "lines": 8,
           "suspicious": 0,
-          "headers": 2
+          "headers": 1
         },
         {
           "page": 91,
@@ -1113,17 +1114,17 @@
           "characters": 117,
           "words": 16,
           "lines": 6,
-          "suspicious": 1,
-          "headers": 1
+          "suspicious": 0,
+          "headers": 2
         },
         {
           "page": 92,
           "nodes": 1,
-          "characters": 105,
-          "words": 14,
+          "characters": 114,
+          "words": 16,
           "lines": 6,
           "suspicious": 0,
-          "headers": 2
+          "headers": 1
         },
         {
           "page": 93,
@@ -1137,34 +1138,34 @@
         {
           "page": 94,
           "nodes": 1,
-          "characters": 115,
+          "characters": 114,
           "words": 18,
           "lines": 7,
           "suspicious": 0,
-          "headers": 1
+          "headers": 2
         },
         {
           "page": 95,
           "nodes": 1,
-          "characters": 920,
-          "words": 139,
-          "lines": 20,
+          "characters": 912,
+          "words": 137,
+          "lines": 19,
           "suspicious": 4,
           "headers": 2
         },
         {
           "page": 96,
           "nodes": 1,
-          "characters": 235,
-          "words": 28,
+          "characters": 244,
+          "words": 30,
           "lines": 9,
           "suspicious": 0,
-          "headers": 2
+          "headers": 1
         },
         {
           "page": 97,
           "nodes": 1,
-          "characters": 654,
+          "characters": 655,
           "words": 92,
           "lines": 18,
           "suspicious": 8,
@@ -1173,7 +1174,7 @@
         {
           "page": 98,
           "nodes": 1,
-          "characters": 101,
+          "characters": 100,
           "words": 15,
           "lines": 5,
           "suspicious": 0,
@@ -1182,7 +1183,7 @@
         {
           "page": 99,
           "nodes": 1,
-          "characters": 1766,
+          "characters": 1767,
           "words": 256,
           "lines": 36,
           "suspicious": 0,
@@ -1191,10 +1192,10 @@
         {
           "page": 100,
           "nodes": 1,
-          "characters": 210,
-          "words": 30,
-          "lines": 15,
-          "suspicious": 0,
+          "characters": 340,
+          "words": 54,
+          "lines": 16,
+          "suspicious": 1,
           "headers": 1
         }
       ]

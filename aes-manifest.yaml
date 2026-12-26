@@ -1,0 +1,40 @@
+# Repository manifest (AES-003). Governance: dlworrell/Catylist.
+manifest_version: 1.0.0
+
+repository:
+  id: herkules-1934-english
+  name: herkules-1934-english
+  full_name: dlworrell/herkules-1934-english
+  owner: dlworrell
+  class: governed-product
+  role: english-technical-edition
+  ownership: project-owned
+  lifecycle: active
+  primary_branch: main
+  issue_tracker: https://github.com/dlworrell/herkules-1934-english/issues
+
+documentation:
+  authority: local
+  roots:
+    - README.md
+    - docs
+    - reports/chapters
+
+governance:
+  authority_repository: dlworrell/Catylist
+  inventory_revision: 1
+  standards_repository: dlworrell/AES
+  managed_by: dlworrell/AEMS
+
+standards:
+  applicable:
+    - AES-002
+    - AES-003
+    - AES-BLD-001
+    - AES-DEV-001
+    - AES-SEC-001
+    - AES-SEC-003
+
+project_zero:
+  state: METADATA
+  accepted_deferrals: []

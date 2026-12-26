@@ -28,7 +28,7 @@ This document tracks the migration from the original HERKULES repository layout 
 | `reference/concordance/` | `reference/concordance/` | Keep | Parts and cross-reference tables remain active. |
 | `build/scripts/` | `archive/pre-edt-work/build-scripts/` or EDT wrappers | Review | Old scripts may contain useful logic, but should not remain the long-term build engine if EDT replaces them. |
 | `output/` | `output/` | Regenerate | Generated outputs are not canonical unless saved as release artifacts. |
-| source manual PDF | `source/original/herkules-manual.pdf` | Move | The scanned/source manual belongs in the original source directory. |
+| source manual PDF | `source/original/Manual-HERKULES-2015-10-16-1.pdf` | Keep | Moved, under its original name. |
 | OCR artifacts | `reports/` or `source/original/ocr/` | Review | Keep reviewed OCR checkpoints; regenerate transient OCR. |
 | translation memory | `reference/tm/` | Move | Project-specific TMX and translation unit files belong here. |
 | old exploratory notes | `archive/pre-edt-work/notes/` | Archive | Preserve for provenance. |
@@ -48,6 +48,6 @@ This document tracks the migration from the original HERKULES repository layout 
 
 Step 8 complete: GitHub Actions CI now runs legacy checks, verifies the EDT dependency, and runs the EDT pilot smoke test with `make edt-pilot`.
 
-The runner expects the source manual at `source/original/herkules-manual.pdf` and writes pilot status to `reports/pilot/pilot-status.json`. Until the source PDF is present, `make edt-pilot` reports that the pilot is configured but does not import the PDF.
+The runner reads the source manual at `source/original/Manual-HERKULES-2015-10-16-1.pdf` and writes pilot status to `reports/pilot/pilot-status.json`. Without a source PDF, `make edt-pilot` stops before it writes anything.
 
 No existing content has been moved yet.

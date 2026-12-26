@@ -1,0 +1,63 @@
+{
+  "number": "2",
+  "slug": "02-general-information",
+  "source": "Manual-HERKULES-2015-10-16-1",
+  "source_language": "sv",
+  "pages": [5, 11],
+  "sections": {
+    "2": "Allmän information",
+    "2.1": "Herkules 1934",
+    "2.2": "Reparation - Kunskapsnivå",
+    "2.3": "Reparation - Arbetsmetoder",
+    "2.4": "Märkning av komponenter",
+    "2.5": "Skruvar",
+    "2.6": "Skruvar",
+    "2.7": "Information - Slitage",
+    "2.8": "Viktiga punkter",
+    "2.9": "Enheter",
+    "2.10": "Tekniska specifikationer"
+  },
+  "tables": {"2.1": "Specification", "2.9": "Older and newer units"},
+  "lists": {"2.1": 9, "2.4": 6},
+  "warnings": {"2.8": "OBSERVERA!"},
+  "terms": {
+    "Motorblock": "motorblock",
+    "Karburator": "karburator",
+    "Distributor": "distributor",
+    "Svänghjul": "svänghjul",
+    "Dynamo": "dynamo",
+    "Tryckplatta": "tryckplatta",
+    "Startmotor": "startmotor",
+    "Vipparmsbrygga": "vipparmsbrygg",
+    "Huvudlager": "huvudlag",
+    "Styrpinne": "styrpinn",
+    "Ventil": "ventil",
+    "Tråg": "tråg",
+    "Låsvätska": "låsvätska",
+    "Sträckgräns": "sträckgräns",
+    "Förspänning": "förspänning",
+    "Åtdragningsmoment": "åtdragningsmoment",
+    "Vridmoment": "vridmoment",
+    "Kilopondmeter": "kilopondmeter",
+    "Atmosfär-övertryck": "atmosfär-övertryck"
+  },
+  "read_against_page_images": {
+    "date": "2026-12-26",
+    "by": "Claude",
+    "ocr": [
+      "Every list bullet is lost or misread, as `e`, `ee`, `.«`, `«` or `.`.",
+      "Page 8: the word `I` is read as the digit `1`.",
+      "Pages 7 and 10: the dash in three headings is read as two characters.",
+      "Page 11: the unit table loses its columns, and one row reads `-:=` for `=`.",
+      "The logo in the page header is read as `15`, `.`, `|` or a made-up word, and the running header and page number stay in the text.",
+      "Bold and italic are lost. The manual uses bold for the points that matter most."
+    ],
+    "source": [
+      "Pages 5 and 6 are unfinished in the manual: a red note stands where full-page pictures of the engine should be.",
+      "Page 7: the weight of the engine is still `xxx` in the manual.",
+      "Page 9: a bracket opened after the block markings is never closed.",
+      "Page 11: the manual gives 1 atö as 1.013 bar. That is the standard atmosphere; the technical atmosphere that atö usually stands for is 0.981 bar. A translator should ask the author, not correct it silently.",
+      "Page 8 quotes a 1955 book by another author at length. Its rights are separate from the manual's."
+    ]
+  }
+}

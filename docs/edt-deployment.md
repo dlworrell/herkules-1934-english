@@ -47,9 +47,24 @@ Dependency metadata is declared in `pyproject.toml`:
 
 ```toml
 dependencies = [
-  "engineering-docs-toolkit @ git+https://github.com/dlworrell/engineering-docs-toolkit.git"
+  "engineering-docs-toolkit @ git+https://github.com/dlworrell/engineering-docs-toolkit.git@362c92a7dc1b2935a6c8ec3400078dd222ea0035"
 ]
 ```
+
+The commit is the reviewed version. Install it with the project, into a virtual
+environment:
+
+```sh
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install -e .
+```
+
+The pilot also needs `pdftoppm` and Tesseract with Swedish: on Debian or Ubuntu,
+`sudo apt-get install poppler-utils tesseract-ocr tesseract-ocr-swe`.
+
+To move to a newer EDT, change the commit in `pyproject.toml` and here, run
+`make edt-pilot chapter-report`, and review what changed in the reports.
 
 ## Build wrapper strategy
 
@@ -62,7 +77,7 @@ make edt-report
 make edt-html
 ```
 
-The placeholder EDT targets are intentionally conservative. They establish the interface without pretending the final EDT command surface is complete.
+`make edt-pilot` imports pages 1 to 100 and rewrites `output/pilot`, `reports/pilot`, `reports/ocr` and `source/swedish/pilot`. It takes about two minutes. `make chapter-check` builds chapter 2 from that import in a few seconds and compares it with [the retained report](../reports/chapters/02-general-information.md).
 
 ## First EDT pilot
 
