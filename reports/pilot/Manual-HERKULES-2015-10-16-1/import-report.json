@@ -2,7 +2,7 @@
   "manifest": ".edt/work/pilot/Manual-HERKULES-2015-10-16-1.project.yml",
   "source_pdf": "source/original/Manual-HERKULES-2015-10-16-1.pdf",
   "source_exists": true,
-  "sha256": "7d73771de4807f7268a0b0a7b708a0ca7d4b3782ff96e91c13c9149ca19bb2d5",
+  "sha256": "7b07c3c4c0783e0efb976c06af75462f038520194d4d8e9ed833298e5299f462",
   "pages_dir": ".edt/work/pilot/Manual-HERKULES-2015-10-16-1/pages",
   "page_range": {
     "start": 1,

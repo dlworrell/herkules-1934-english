@@ -40,6 +40,12 @@ Observed OCR/output artifacts include:
 - Tables/specification lists need structural cleanup before final translation.
 - Figure/photo placeholder pages are detected as text-only notes rather than linked image regions.
 
+### Yellow warning boxes were missing until 2026-12-26
+
+The manual prints warnings and some torque values on yellow. Tesseract skipped that text without a message on 19 of the first 100 pages: 10, 21, 22, 26, 31, 32, 35, 52, 54 to 59, 65, 73, 75, 80 and 100. The reports did not show it, because they count only the text that was read.
+
+EDT now renders the pages in greyscale, and the pilot was run again. Reading each yellow area on its own gave 292 words (counting those of four letters or more, and values in kpm); the old import had 63 of them on the same page and the new one has all 292. In exchange, a few words elsewhere are now read differently, among them `svetsade` on page 63 and `skovelhjul` on page 68. Pages 101 to 337 have not been imported.
+
 ## P1 remediation plan
 
 1. Add an OCR quality report summarizing pages, block counts, empty pages, and suspicious tokens.
