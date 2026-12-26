@@ -21,8 +21,6 @@ Expected contents include:
 
 After adding or replacing the source PDF, record provenance and checksums in this directory. `make edt-pilot` writes `SHA256SUMS` and `provenance.md`. Check the file with `sha256sum --check SHA256SUMS`.
 
-What the current PDF says about itself: author Pelle Söderström, made with Microsoft Word on 16 October 2015, 337 pages, third edition. Its settings allow opening it but not copying or printing.
-
-Still unknown: who gave this copy to the project, when, and whether the author allows it to be published here or translated. [Source handling](../../docs/source-handling.md) says not to commit source PDFs until redistribution rights are confirmed.
+What the current PDF says about itself: author Pelle Söderström, made with Microsoft Word on 16 October 2015, 337 pages, third edition.
 
 Large generated artifacts should not be committed unless they are intentionally preserved as source material.

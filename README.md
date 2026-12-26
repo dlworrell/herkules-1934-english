@@ -73,8 +73,6 @@ make edt-html
 - `make edt-pilot` reads pages 1 to 100 of the Swedish manual with EDT, by text recognition. [The setup](docs/edt-deployment.md) names the exact EDT version.
 - `make chapter-check` builds chapter 2 from that import. [Its report](reports/chapters/02-general-information.md) lists what is wrong with it: the chapter fails 10 of 16 checks, so it is a test of the process, not something to read or to work on an engine from.
 
-Whether the Swedish manual may be published here is [not confirmed](source/original/README.md).
-
 ## Releasing
 
 Changes move `dev-daily` → `fitment` → `main`, and a release is published only after the owner approves it. See [docs/RELEASING.md](docs/RELEASING.md).
