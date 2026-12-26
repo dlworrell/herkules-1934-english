@@ -49,7 +49,7 @@ In the manual itself:
 - Page 7: the weight of the engine is still `xxx` in the manual.
 - Page 9: a bracket opened after the block markings is never closed.
 - Page 11: the manual gives 1 atö as 1.013 bar. That is the standard atmosphere; the technical atmosphere that atö usually stands for is 0.981 bar. A translator should ask the author, not correct it silently.
-- Page 8 quotes a 1955 book by another author at length. Its rights are separate from the manual's.
+- Page 8 quotes a 1955 book by another author at length.
 
 ## Where it came from
 
