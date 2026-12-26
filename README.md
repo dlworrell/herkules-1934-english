@@ -71,7 +71,7 @@ make edt-html
 
 - `make build` joins the English chapters. They are placeholders: no chapter is translated yet.
 - `make edt-pilot` reads pages 1 to 100 of the Swedish manual with EDT, by text recognition. [The setup](docs/edt-deployment.md) names the exact EDT version.
-- `make chapter-check` builds chapter 2 from that import. [Its report](reports/chapters/02-general-information.md) lists what is wrong with it: the chapter fails 10 of 16 checks, so it is a test of the process, not something to read or to work on an engine from.
+- `make chapter-check` builds chapter 2 from that import. [Its report](reports/chapters/02-general-information.md) lists what is wrong with it: the chapter fails most of its checks, so it is a test of the process, not something to read or to work on an engine from.
 
 ## Releasing
 
