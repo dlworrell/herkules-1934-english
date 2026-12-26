@@ -67,7 +67,11 @@ make edt-report
 make edt-html
 ```
 
-The existing build currently creates a placeholder output. The next step is replacing the placeholder with an EDT-backed pipeline that reads `edt/project.yml` and produces structured reports and publication outputs.
+## What works today
+
+- `make build` joins the English chapters. They are placeholders: no chapter is translated yet.
+- `make edt-pilot` reads pages 1 to 100 of the Swedish manual with EDT, by text recognition. [The setup](docs/edt-deployment.md) names the exact EDT version.
+- `make chapter-check` builds chapter 2 from that import. [Its report](reports/chapters/02-general-information.md) lists what is wrong with it: the chapter fails 10 of 16 checks, so it is a test of the process, not something to read or to work on an engine from.
 
 ## Releasing
 

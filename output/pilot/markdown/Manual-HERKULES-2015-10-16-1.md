@@ -5,7 +5,7 @@ HERKULES
 
 1934
 
-Söderström”s Motor Werkstad
+Söderström'”s Motor Werkstad
 Kil — Wermland - Sverige
 
 uv Söderström - HERKULES 1934
@@ -17,7 +17,7 @@ Tredje utgåvan, Okt 2015
 lr
 
 Söderström - HERKULES 1934
-P Rak 16-Cylinder
+PF Rak 16-Cylinder
 Introduktion
 
 ”Det här har gjorts efter min bästa förmåga,
@@ -25,7 +25,7 @@ endast det bästa är gott nog”
 
 P. Söderström
 
-lr
+fd
 
 Söderström - HERKULES 1934
 Rak 16-Cylinder
@@ -72,19 +72,19 @@ Kil 2015
 
 Pelle Söderström
 
-huvet Söderström - HERKULES 1934
+hnydt Söderström - HERKULES 1934
 Rak 16-Cylinder
 Allmän information
 
 HELBILDER PÅ MOTORN. FYRA SIDOR
 
-huvet Söderström - HERKULES 1934
+hnydt Söderström - HERKULES 1934
 Rak 16-Cylinder
 Allmän information
 
 HELBILDER PÅ MOTORN. FYRA SIDOR
 
-Söderström - HERKULES 1934
+. Söderström - HERKULES 1934
 Rak 16-Cylinder
 
 Allmän information
@@ -116,7 +116,7 @@ de speciella mekaniska komponenter vilka icke kan härledas till allmän
 motorkunskap.
 
 15 Söderström - HERKULES 1934
-Rak 16-Cylinder
+| Rak 16-Cylinder
 
 Allmän information
 
@@ -163,7 +163,7 @@ säkerhet är mycket stor.”
 
 C. Borgenstam
 
-. Söderström - HERKULES 1934
+15 Söderström - HERKULES 1934
 Rak 16-Cylinder
 
 Allmän information
@@ -203,7 +203,7 @@ uppstå vad som blir Höger resp Vänster. Dock är komponenterna alltid
 märkta från motorns Höger/Vänster, ej montörens.
 
 15 Söderström - HERKULES 1934
-| Rak 16-Cylinder
+Rak 16-Cylinder
 
 Allmän information
 
@@ -235,6 +235,10 @@ angetts.
 
 På de flesta sidor rörande själva montaget, finns varnings- och upplysnings-
 rutor med gul text.
+
+OBSERVERA! Det finns synnerligen goda själ för att dessa rutor
+skall respekteras, enär det ligger stor erfarenhet och många tankar
+bakom deras tillkomst. Stora motorskador kan stå på spel!
 
 10
 
@@ -269,8 +273,7 @@ moment och dylikt, se under respektive delavsnitt.
 11
 $$
 
-$$
-hud Söderström - HERKULES 1934
+ef Söderström - HERKULES 1934
 
 Rak 16-Cylinder
 Motoreffekt - Vridmoment
@@ -285,23 +288,20 @@ Ovanstående kurvor är hämtade från Volvos manual. De visa skillnaden vid
 vilket varvtal den ökade effekten tas ut för de båda modellerna.
 
 ALLMÄNT
-Typbeteoknög! 553440 5100:66 068 NN ONSDID RA SR ESNKDNAR B20A B20B
-Effekt; hk Vid varv/min; (SAP) =:as:iansnresiaese dvs sense 90/4800 118/5800
-(ÖN) av lrervajöteb lans Nine es a sis bid 82/4700 100/5500 (105/5500)”
-Max. moment, kgm vid varv/min, (SAE) ....sssrsserssrss 16,5/3000 17/3500
-(DINA Sa eds aierskorssgia 16/2300 15,5/3500 (16/3500)"
-
+Typbeteckning «......ssssss SINNLSJ RIS DIA RR SKINS RI SSEAR B20A B20B
+Effekt; hk: Vid Varv/min: (SAP) >:.sssannrersdeens tinsg neve 90/4800 118/5800
+KÖN) aa lrerva ören ble Nns ss es a sis bid 82/4700 100/5500 (105/5500)”
+Max. moment, kgm vid varv/min, (SAE) .....ssrssessrses 16,5/3000 17/3500
+(ÖN re san fed eales unge 16/2300 15,5/3500 (16/3500)"
 Kompressionstryck (varm motor) vid kringvridning med
-
-startmotor, 250—300 varv/min. kg/CmM2? .ssissesssrerssas 11-13 12-14
-ISAK Sorneskostöreyers 155—185 170—200
-Kom prönsl öra fr «see een SENS ATEN orarafen felörgin 8,7 9,5
+startmotor, 250—300 varv/min. kg/CmM? s.ssissessserssser 11-13 12-14
+IDSANGINN bornerkevvöRters 155—185 170—200
+Kom pröbötörER a frö «7000, 0;00-0 UKN SS NANNE: KSN förr 8,7 9,5
 
 12
-$$
 
 $$
-» Söderström - HERKULES 1934
+Söderström - HERKULES 1934
 Rak 16-Cylinder
 Motoreffekt - Vridmoment
 
@@ -318,7 +318,7 @@ Herkules 1934:
 e -Tunnare Cylinderlockspackning
 
 e - Insugsventiler såsom B20B, alltså M44mm (Isf M42mm)
-e« Dubbla Distributorer å S0kV samt IRIDIUM Tändstift
+e« Dubbla Distributorer å SOkV samt IRIDIUM Tändstift
 
 Ett antagande kan sålunda vara i sin fulla rimlighet att vardera Motorblock
 utveckla ca 105 hästkrafter.
@@ -343,18 +343,20 @@ Sålunda skola Herkules 1934 utveckla:
 13
 $$
 
-hueet! Söderström - HERKULES 1934
+Söderström - HERKULES 1934
 Rak 16-Cylinder
 Motoreffekt - Vridmoment
 
 3.3 Effekt- / Momentkurva B20 A
 
+IS IN
+
 14
 
-lid
+lör
 
 Söderström - HERKULES 1934
-MPR Rak 16-Cylinder
+MR Rak 16-Cylinder
 
 Bottenram - Stomme
 
@@ -378,8 +380,8 @@ fyllts med ljuddämpande polyurethane-skum. Detta i form av trälim.
 
 15
 
-po Söderström - HERKULES 1934
-MPR Rak 16-Cylinder
+wu Söderström - HERKULES 1934
+MR Rak 16-Cylinder
 
 Bottenram - Stomme
 
@@ -387,10 +389,10 @@ För egna anteckningar:
 
 16
 
-för of
+rf
 
 Söderström - HERKULES 1934
-MPR Rak 16-Cylinder
+MR Rak 16-Cylinder
 
 Motorns ingående delar
 
@@ -492,8 +494,8 @@ Mykå AB.
 19
 $$
 
-po Söderström - HERKULES 1934
-MPR Rak 16-Cylinder
+wu Söderström - HERKULES 1934
+MR Rak 16-Cylinder
 
 Motorns ingående delar
 
@@ -501,7 +503,7 @@ För egna anteckningar:
 
 20
 
-pos Söderström - HERKULES 1934
+pe Söderström - HERKULES 1934
 
 Rak 16-Cylinder
 Motorns ingående delar
@@ -528,35 +530,41 @@ kan köras på blyfri bensin.
 Inspektera Motorblocket samt Cylinderlockets tätningsytor noggrant och gör
 vid behov rent innan montagearbetet påbörjas. Cylinderlocket samt
 Cylinderlockspackningen centreras därefter vid montage med hjälp av
-styrpinnar i två av skruvhålen.
-
-Smörj därefter Cylinderlocks-
+styrpinnar i två av skruvhålen. Tillse även innan montage att oljekanalen för
+smörjning av vipparmarna icke är tillsluten på grund av felaktig eller
+felaktigt monterad cylinderlockspackning. Smörj därefter Cylinderlocks-
 skruvarna med motorolja, montera dem i hålen och drag dem först lätt så
 att styrpinnarna kan demonteras. Efter att samtliga skruvar sitter på plats,
 kan Cylinderlocket därefter dragas i den bestämda ordning som bilden på
 nästa sida visa.
 
 Styrpinnar för
-Cylinderlock
+
+3 Cylinderlock
 
 Tillse att oljekanalen är fri. Styrpinnar för Packning samt Cylinderlock
 
 21
 
-ll
-
-Söderström - HERKULES 1934
-MPR Rak 16-Cylinder
+» Söderström - HERKULES 1934
+MR Rak 16-Cylinder
 
 Motorns ingående delar
 
 Dragning av Cylinderlock skall ske i tre steg enligt följande:
 
 . 1:a dragningen, enligt ordning beskrivet nedan 3kpm +/-0,5 kpm
-e 2:a dragningen, 6kpm +/-0,5 kpm
+. 2:a dragningen, 6kpm +/-0,5 kpm
 . 3:e dragningen, 9I9kpm +/-0,5 kpm
-7 3 1
+7 3 1 5
 SH | I
+
+7
+I
+
+Å
+
+6 CV Ö Ö
 
 OO
 
@@ -565,7 +573,18 @@ OO
 
 Åtdragningsföljd för Cylinderlocksskruvar
 
-2 9
+29
+
+2
+1
+
+Efterdragning av Cylinderlock
+
+Vid start av motor med ny Cylinderlockspackning, skall motorn
+köras i ca 10 minuter, därefter stängas av. Efter att ha svalnat
+skall Cylinderlocket efterdragas. Lossa respektive skruv
+endast en aning för att övervinna vilofriktionen innan slut-
+dragning enligt specifikation ovan.
 
 5.3.3 Packningar vid Cylinderlock - Allmän information
 
@@ -689,7 +708,7 @@ e  Ventilspindel, tillåten förslitning Max 0,02mMmm
 24
 
 $$
-Söderström - HERKULES 1934
+ww Söderström - HERKULES 1934
 
 Rak 16-Cylinder
 Motorns ingående delar
@@ -717,7 +736,7 @@ justeras det Cylinderlockets ventiler nummer: 4, 6, 7 samt 8.
 25
 $$
 
-MORE
+add
 
 Söderström - HERKULES 1934
 Rak 16-Cylinder
@@ -748,10 +767,17 @@ Vevaxelgrader: Justera ventil nr: Anmärkning
 1352 - Varv2 12, 14, 15, 16
 5.3.9 Vid demontering av Cylinderlock
 
+Vid demontering av Cylinderlock, vänd och vrid på Locket för att höra om
+det inmonterade Fördelningsröret för kylvatten sitter löst. Om så, måste
+den bakre frostpluggen borras/brytas ur och nödvändig fastsättning ske.
+Om denna åtgärd förbises, kan kylningen äventyras med motorskador som
+
+följd.
+
 26
 
-Söderström - HERKULES 1934
-Rak 16-Cylinder
+s Söderström - HERKULES 1934
+Mrs Rak 16-Cylinder
 
 Motorns ingående delar
 
@@ -791,8 +817,8 @@ med mätur, icke överstiga 0,15mm
 
 27
 
-Söderström - HERKULES 1934
-Rak 16-Cylinder
+s Söderström - HERKULES 1934
+Mrs Rak 16-Cylinder
 
 Motorns ingående delar
 
@@ -834,7 +860,7 @@ renoveringsfirman LJ Trim AB.
 28
 
 Söderström - HERKULES 1934
-MPR Rak 16-Cylinder
+MR Rak 16-Cylinder
 
 Motorns ingående delar
 
@@ -863,10 +889,8 @@ Ramlagertappar på vevaxel
 
 29
 
-a
-
 Söderström - HERKULES 1934
-MPR Rak 16-Cylinder
+MR Rak 16-Cylinder
 
 Motorns ingående delar
 
@@ -901,7 +925,6 @@ Mått för Vevlagertappar, se Vevstakar
 30
 
 s Söderström - HERKULES 1934
-
 Rak 16-Cylinder
 
 Motorns ingående delar
@@ -939,6 +962,8 @@ Ram- och Vevlagertappar slipas till sinsemellan lika mått. Dessa mått, vilka
 är angivna i specifikationen, måste noga följas för att rätt lagerspel skall
 erhållas tillsammans med de färdiga lagerskålarna.
 
+|Skavning av Lagerskålar eller filning får absolut ej förekomma.
+
 31
 
 Söderström - HERKULES 1934
@@ -964,6 +989,9 @@ breddmått i förhållande till dimensionen.
 Har Vevaxeln slipats till rätt mått erhålles rätt lagerspel då motsvarande
 Lagerskål monteras.
 
+Lagerskålarna får ej skavas och Överfallen får heller aldrig filas för hårdare
+ansättning av lagren.
+
 Skruvarna skall dragas med momentnyckel.
 
 Se specifikation för uppgifter om åtdragningsmoment.
@@ -971,7 +999,7 @@ Se specifikation för uppgifter om åtdragningsmoment.
 32
 
 » Söderström - HERKULES 1934
-MPR Rak 16-Cylinder
+MR Rak 16-Cylinder
 
 Motorns ingående delar
 
@@ -1010,8 +1038,8 @@ e Vevstaksöverfall 5,2 - 5,8 kpm
 
 33
 
-Söderström - HERKULES 1934
-MPR Rak 16-Cylinder
+» Söderström - HERKULES 1934
+MR Rak 16-Cylinder
 
 Motorns ingående delar
 
@@ -1040,12 +1068,15 @@ Motorns ingående delar
 
 34
 
-ee Söderström - HERKULES 1934
+est Söderström - HERKULES 1934
 
 Rak 16-Cylinder
 Motorns ingående delar
 
 5.4.10 Vevstakar / Vevlager - Förfarande enligt Volvo
+
+Vid montage av Vevstakar mot Vevaxel, skall Vevstakens numrering
+vändas från Kamaxeln. .
 
 Vevstakar —- Byte av Bussning
 
@@ -1061,7 +1092,7 @@ och eventuell S-krök. Vid behov riktas de. (bild 37) Muttrar och skruvar bör
 bytas i samband med renovering.
 
 veuwe
-fora
+sosse
 
 Bild 36. Kolvtappens passning Bild 37. Kontroll av vevstake
 
@@ -1085,8 +1116,9 @@ Bild 35, Byte av bussning, vevstake
 
 36
 
+a .” .”
 s Söderström - HERKULES 1934
-MprMrsn Rak 16-Cylinder
+Port Rak 16-Cylinder
 
 Motorns ingående delar
 
@@ -1129,10 +1161,10 @@ Loctite för främre drev vars skruv även hålla remskiva.
 
 37
 
-lid
+lör
 
 Söderström - HERKULES 1934
-MPR Rak 16-Cylinder
+MR Rak 16-Cylinder
 
 Motorns ingående delar
 
@@ -1165,10 +1197,8 @@ Kamaxellager
 
 38
 
-rf
-
 Söderström - HERKULES 1934
-MPR Rak 16-Cylinder
+MR Rak 16-Cylinder
 
 Motorns ingående delar
 
@@ -1184,8 +1214,8 @@ Ventillyftare
 
 39
 
-po Söderström - HERKULES 1934
-MPR Rak 16-Cylinder
+wu Söderström - HERKULES 1934
+MR Rak 16-Cylinder
 
 Motorns ingående delar
 
@@ -1193,8 +1223,8 @@ För egna anteckningar:
 
 40
 
-Söderström - HERKULES 1934
-MPR Rak 16-Cylinder
+» Söderström - HERKULES 1934
+MR Rak 16-Cylinder
 
 Motorns ingående delar
 
@@ -1228,10 +1258,10 @@ e« Överdimension kolvringar 0,030”
 
 41
 
-lid
+lör
 
 Söderström - HERKULES 1934
-MPR Rak 16-Cylinder
+MR Rak 16-Cylinder
 
 Motorns ingående delar
 
@@ -1267,7 +1297,7 @@ vinkelrätt mot kolvtappshålet.
 
 42
 
-est Söderström - HERKULES 1934
+- Söderström - HERKULES 1934
 
 Rak 16-Cylinder
 Motorns ingående delar
@@ -1290,13 +1320,13 @@ lagerytor.
 Drag Vevstaksmuttrarna enligt föreskrivet moment. Se specifikation.
 
 VOLVO
-107
+100 7
 
 Bild 38. Märkning av kolv och block
 
 43
 
-po Söderström - HERKULES 1934
+wu Söderström - HERKULES 1934
 
 Rak 16-Cylinder
 Motorns ingående delar
@@ -1321,8 +1351,8 @@ emedan cylinderloppen där har sin minsta diameter.
 
 44
 
-st Söderström - HERKULES 1934
-MPR Rak 16-Cylinder
+- Söderström - HERKULES 1934
+MR Rak 16-Cylinder
 
 Motorns ingaende delar
 
@@ -1361,10 +1391,10 @@ mm.
 
 45
 
-fö. dl
+lör
 
 Söderström - HERKULES 1934
-MPR Rak 16-Cylinder
+MR Rak 16-Cylinder
 
 Motorns ingående delar
 
@@ -1374,7 +1404,7 @@ Huvudkropp
 
 De tre Mellanstycken, samt den bakre sk
 Registerkåpan har en av gavlarna (den mot
-det framförvarande blocket) nedfrästa till 21mm
+det framförvarande blocket) nedfrästa till 2mm
 på en större del av ytan. Detta för att kunna
 flexa vid olika längdutvidgningar av motorn,
 vilket kunna uppstå vid uppstart såsom kall.
@@ -1398,12 +1428,17 @@ tillverkning.
 
 46
 
-et Söderström - HERKULES 1934
+est Söderström - HERKULES 1934
 
 Rak 16-Cylinder
 Motorns ingående delar
 
 Anslutningar, Kylvattenrör.
+
+Här synes de rör som svetsats i den övre 20mm
+plåt vilken sedermera ansluts mot resp. Cylinder-
+
+- topp.
 
 Efter att rören svetsats mot 20mm plåten är
 plåten i sin tur svetsad mot Mellandelen.
@@ -1419,10 +1454,10 @@ mot Cylinderlocket.
 
 47
 
-för. dd
+för. dl
 
 Söderström - HERKULES 1934
-MPR Rak 16-Cylinder
+MR Rak 16-Cylinder
 
 Motorns ingående delar
 
@@ -1466,7 +1501,8 @@ nödvändiga slipningar utfördes.
 
 48
 
-uu Söderström - HERKULES 1934
+Pest Söderström - HERKULES 1934
+
 Rak 16-Cylinder
 Motorns ingående delar
 
@@ -1492,8 +1528,10 @@ Ad acta!
 
 49
 
-- Söderström - HERKULES 1934
-MPR Rak 16-Cylinder
+rf
+
+Söderström - HERKULES 1934
+MR Rak 16-Cylinder
 
 Motorns ingående delar
 
@@ -1536,6 +1574,7 @@ timmar hade det fortfarande kvar spänsten och
 kändes lika mjuk som en referensbit.
 
 Iakttagelser efter Test 2:
+mm
 
 Summering: SuperFix lossnar över tid
 från blästrad plåt vid vilket det limmats.
@@ -1547,9 +1586,8 @@ anses möjligt, genom att demontera Transmissionsplåten för inspektion.
 
 51
 
-förd
+wu Söderström - HERKULES 1934
 
-Söderström - HERKULES 1934
 Rak 16-Cylinder
 Motorns ingående delar
 
@@ -1557,17 +1595,15 @@ Motorns ingående delar
 
 Efter att ha utfört ett långtidstest beträffande SuperFix förmåga att
 motstå varm motorolja, har beslutats att inte demontera detta i den bakre
-
-sk Registerkåpan.
-
-(Se tidigare avsnitt) Resonemanget kring detta har
-
+sk Registerkåpan. (Se tidigare avsnitt) Resonemanget kring detta har
 varit att värdet av att slippa ett eventuellt kedjerassel i kupén överväger.
 
 För att demontera Registerkåpan måste Kedjetransmissionen demonteras,
 samt även hela bakre Motorblock lossas. Vevaxeln i det aktuella Blocket
 måste också demonteras, för att kunna lossa de skruvar som hålla
 Registerkåpan.
+
+|Se även: Mellanstycken - Monteringsförfarande]
 
 Registerkåpa på plats mellan Block och
 Växellåda. För att demontera kåpan,
@@ -1581,8 +1617,10 @@ av Blocket.
 
 52
 
-est Söderström - HERKULES 1934
-MPR Rak 16-Cylinder
+för. od
+
+Söderström - HERKULES 1934
+MR Rak 16-Cylinder
 
 Motorns ingående delar
 
@@ -1598,12 +1636,19 @@ SKRIV OM DE FÖRSÄNKTA SKRUVAR SOM NITATS!!!
 
 53
 
-eat Söderström - HERKULES 1934
-MPR Rak 16-Cylinder
+för. dl
+
+Söderström - HERKULES 1934
+MR Rak 16-Cylinder
 
 Motorns ingående delar
 
 5.7.7 Mellanstycken - Monteringsförfarande
+
+Montering av Mellanstycken mot Motorblock kan medföra en del problem
+på grund av den komplexa konstruktionen. Men genom att läsa igenom
+och följande nedanstående råd, och följa dem till punkt och pricka, så
+underlättas arbetet avsevärt.
 
 Mellanstycke av den typ som sitter
 monterad mellan de tre första Motor-
@@ -1613,14 +1658,20 @@ Block två och tre.
 Bakre avslutningen, den så kallade
 Registerkåpan.
 
+Anm! Med framförvarande (främre) respektive bakomvarande (bakre)
+Block menas givetvis att Motorblocken står i en viss ordning. Block
+nummer 1 står längst fram, Block nr2 står bakom nr1 osv. Alltså, kan
+man tänka sig framförvarande och bakomvarande beträffande placering...
+
 54
 
 s Söderström - HERKULES 1934
-Rak 16-Cylinder
+MR Rak 16-Cylinder
 
 Motorns ingående delar
 
 Mellanstycken - Monteringsförfarande
+
 Steg 1) Montera Mellanstycke mot framförvarande Motorblock
 
 . - Mellanstycket skall monteras mot främre Motorblock innan
@@ -1635,6 +1686,9 @@ e« Placera Motorblocket på Tråget, fäst det tillfälligt med de två
 . Stryk på ett tunt lager motorsilikon, typ: LocTite 5910.
 Observera! Med för tjockt lager motorsilikon försvåras montaget.
 
+Observera! Det skall inte vara motorsilikon in tätningsytan
+mot Tråget i det här skedet. Det kommer i Steg 2.
+
 ee Skjut aktuellt Mellanstycke på plats längs med Tråget. Förvissa
 dig om att Mellanstycket inte lyfts, utan att det hela tiden har
 kontakt med Tråget. I annat fall försvåras vidare montage, och
@@ -1642,9 +1696,8 @@ det kan bli problem med tätningen mellan Tråg och Mellanstycke.
 
 « Montera och drag växelvis de 6st UNC1/4" skruvar som hålla
 Mellanstycket. MAX ikpm (10Nm). Använd LocTite Medel
-
 som skruvlåsning. Skruva inte för hårt, då kan metallspacklet
-spricka. — Observera! Läs montageanvisningen för motorsilikonet.
+spricka. Observera! Läs montageanvisningen för motorsilikonet.
 
 . Lossa de tillfälliga montageskruvarna samt Z14mm styrpinnarna.
 Lyft den monterade enheten försiktigt och placera den på lämplig
@@ -1653,10 +1706,10 @@ plats inför kommande montage av Vevaxel, Kolvar mm.
 .« - Upprepa förfarandet med övriga Mellanstycken inklusive bakre
 Registerkåpa.
 
-EE .” .”
-s Söderström - HERKULES 1934
+55
 
-Rak 16-Cylinder
+s Söderström - HERKULES 1934
+MR Rak 16-Cylinder
 
 Motorns ingående delar
 
@@ -1664,25 +1717,25 @@ Mellanstycken - Monteringsförfarande
 
 Steg 2) Montera Mellanstycke och Motorblock mot Tråg.
 
-Efter sedvanlig rengöring är det således dags att Montera Vev-
-
-Hantera enheten varsamt,
+. Efter sedvanlig rengöring är det således dags att Montera Vev-
+axel, Vevstakar, Kolvar mm. Observera! Kedja måste placeras på
+Kedjehjulet innan Vevaxel monteras. Hantera enheten varsamt,
 enär metallspacklet har en låg hållfasthet och ej tåla någon
 ovarsam behandling. Placera därför enheten på lämplig bänk med
 så mjukt underlag att montering kan utföras. Låt ej enhetens vikt
 påverka Mellanstycket utan tillse att belastningen hela tiden ligga
-
 på Motorblocket. Ett sätt att lösa detta är att låta Mellanstycket
 hänga utanför bänkens kant.
 
-Rengör Motorblockets samt Mellanstyckets undersida. Så även
+« Rengör Motorblockets samt Mellanstyckets undersida. Så även
 Trågets ovansida. Därefter bestrykes detaljerna med motor-
 silikon typ: LocTite 5910. Spåret, som synes i bild, skall fyllas
 med motorsilikon. Detta utgör således en möjlighet för silikonet
 att kunna flexa på ett mer adekvat sätt än om det endast vore av
-det tunna skiktet.
+det tunna skiktet. Observera! Läs montageanvisningen för
+motorsilikonet.
 
-Drag fast enheten mot Tråget. För rätt förfarande, se kapitel:
+. Drag fast enheten mot Tråget. För rätt förfarande, se kapitel:
 5.7.6 - Skruv mellan Block och Tråg samt 5.7.7 Skruvar -
 Åtdragningsmoment.
 
@@ -1692,12 +1745,13 @@ att flexa.
 
 56
 
-est Söderström - HERKULES 1934
+oe Söderström - HERKULES 1934
 
 Rak 16-Cylinder
 Motorns ingående delar
 
 Mellanstycken - Monteringsförfarande
+
 Steg 3) Montera eftervarande enhet mot framförvarande.
 
 . — Efter rengöring av alla aktuella tätningsytor är det således dags
@@ -1705,18 +1759,15 @@ att Montera eftervarande enhet mot framförvarande. Motorsilikon
 typ: LocTite 5910 påstrykes och hanteras enligt tidigare.
 
 . Placera enheten så att den kan tryckas ner i hörnet mellan
-
 framförvarande Mellanstycke samt Tråg. Undvik att skjuta
-detaljerna för 18hga sträckor, enär motorsilikonet då kan tryckas
-
+detaljerna för långa sträckor, enär motorsilikonet då kan tryckas
 undan med läckage som följd.
 
 . Finn ett lämpligt mindre cylindriskt brytspett vilket placeras i det
 bakre Z14mm styrpinnhålet. Pressa Blocket mot framförvarande
 Mellanstycke, så att styrpinnen kan placeras i det främre D14mm
-styrpinnhålet.
-
-så att Motorblockets främre
+styrpinnhålet. Observera! Tillse att Motorblocket inte svänger iväg
+i sidled, utan följer en linjär rörelse så att Motorblockets främre
 tätningsyta samt tätningsytan på framförvarande Mellanstycke
 hela tiden hålles parallellt.
 
@@ -1729,8 +1780,8 @@ tidigare.
 
 57
 
-a Söderström - HERKULES 1934
-MPR Rak 16-Cylinder
+- Söderström - HERKULES 1934
+MR Rak 16-Cylinder
 
 Motorns ingående delar
 
@@ -1747,14 +1798,23 @@ För Registerkåpa:
 För bakre Registerkåpa gäller att montera 2st skruv enl bild. Drag till fullt
 moment. Använd LocTite medel.
 
+Observera! Tillse att det finnes en minst
+i1mm bred spalt i det vridsäkrade
+Flexfästet, mätt ca 2mm djupt nedåt från
+översta plåtytan .
+
+Minst I mm
+spalt måste
+finnas här..
+
 Skruvar, Vridsäkringsplåtar - Åtdragningsmoment
 . M8 2,7kpm
 . M10 5,3kpm
 
 58
 
-» Söderström - HERKULES 1934
-MPR Rak 16-Cylinder
+s Söderström - HERKULES 1934
+Mrs Rak 16-Cylinder
 
 Motorns ingående delar
 
@@ -1778,10 +1838,13 @@ e Front vid Kamdrevkåpa UNC 5/16 x 50 8.8 2st
 « UNC 5/16” Mot främre Transmissionskåpa 1,6 kpm LocTite - Medel
 « UNC 5/16” Mot Motorblock Fram - Höger 2,2 kom LocTite - Medel
 
++x OBSERVERA! Använd LocTite sparsamt för att undvika att av
+misstag låsa fast O14mm Styrpinnarna mot Tråget. a
+
 59
 
-po Söderström - HERKULES 1934
-MPR Rak 16-Cylinder
+wu Söderström - HERKULES 1934
+MR Rak 16-Cylinder
 
 Motorns ingående delar
 
@@ -1790,7 +1853,6 @@ För egna anteckningar:
 60
 
 Söderström - HERKULES 1934
-
 Rak 16-Cylinder
 Motorns ingående delar
 
@@ -1824,15 +1886,16 @@ skruvats på plats med ett antal M3-skruvar.
 
 61
 
-est Söderström - HERKULES 1934
-MPR Rak 16-Cylinder
+för. dl
+
+Söderström - HERKULES 1934
+MR Rak 16-Cylinder
 
 Motorns ingående delar
 
 5.8.2 Ventilkåpa - Tillverkning, i Bilder
 
 I bilderna framgår den tillverkningsprocess som utförts för att få fram den
-
 färdiga Ventilkåpan. Förhoppningsvis är dessa bilder ett stöd, i händelse att
 det i framtiden uppstår problem med t ex limningen av originalkåporna.
 
@@ -1852,8 +1915,6 @@ På originalkåporna har det svetsats gängade cylindriska kutsar. Det
 har även tillverkats små rostfria, gängade Styrpinnar som skruvats upp
 i kutsarna. Genom att de gängade Y4”-hålen som originalkåporna sitter
 fast i borrats upp till d7mm, styr dessa Styrpinnar i Cylinderlocket.
-
-Svetsade kutsar
 
 Styrpinnarnas diameter har valts med tanke på att de skall kunna hålla
 fast original Gummi/Kork-packning. Såväl packningen tjocklek som
@@ -1877,7 +1938,6 @@ spänsten, för att få dem att hålla tills nästa ventiljustering.
 63
 
 Söderström - HERKULES 1934
-
 Rak 16-Cylinder
 Motorns ingående delar
 
@@ -1921,14 +1981,14 @@ Motorns ingående delar
 
 Montering - Arbetsordning:
 
-Efter att Ventilkåpan rengjort på vederbörligt sätt och skall åter-
+. — Efter att Ventilkåpan rengjort på vederbörligt sätt och skall åter-
 monteras, måste Packningarna ägnas stor omsorg för att tillförsäkra
 sig om att Kåpan kommer att hålla tätt. Vid behov, byt Packningarna.
 Vid tveksamhet, eller om man medvetet vill ge Packningarna en respit,
 tag bort de 1mm Brickor som sitter på 12-Pinnskruvar som hålla
 Kåpan. Sätt fast Brickorna på härför avsedd plats.
 
-Lyft försiktigt Ventilkåpan på plats. Ge akt på att inte Packningarna
+. Lyft försiktigt Ventilkåpan på plats. Ge akt på att inte Packningarna
 lossnar och eller kommer ur läge. Var varsam så att inte rören till
 Vevhusventilationen skadas eller böjs. Vid behov, böjs röret för Övre
 Kylstam undan en bit så att inte Kåpan repas av dess fäste.
@@ -1936,15 +1996,26 @@ Kylstam undan en bit så att inte Kåpan repas av dess fäste.
 Om Kåpan trilskas och inte alls vill passa på M12-Pinnskruvarna, kan
 de böjas till en bättre position med hjälp av ett rör. Var dock varsam.
 
-Montera M12-Kupolmuttrarna. Använd LocTite - SVAG. Drag därefter
+OBSERVERA! Var ytterst vaksam och försiktig så att inte rören
+för Vevhusventilationen skadas eller böjs. .
+
+. Montera M12-Kupolmuttrarna. Använd LocTite - SVAG. Drag därefter
 Muttrarna korsvis och lite åt gången tills fullt moment uppnåtts.
 
-Drag skruvar för Övre Kylstamfäste, samt de Banjoskruvar som sitter i
+OBSERVERA! Kupolmuttrarna måste vara av A4-kvalite för att
+klara belastningen. .
+
+Moment för dragning av M12-Muttrar för Ventilkåpa skall vara:
+8kpm (80Nm)
+
+. Drag skruvar för Övre Kylstamfäste, samt de Banjoskruvar som sitter i
 Vevhusventilationsrören. Glöm inte den Kalibrerade Nippel som skall
 sitta monterad i Vevhusventilationsröret. För rätt montage av Nippeln,
 se avsnitt: Vevhusventilation XXX
 
-pos Söderström - HERKULES 1934
+65
+
+pe Söderström - HERKULES 1934
 
 Rak 16-Cylinder
 Motorns ingående delar
@@ -1956,18 +2027,20 @@ Block 13-16 är limmad permanent och skall ej under några omständigheter
 lossas. Skruven håller det bakre fästet för Ventilkåpan. Den mutter som
 håller fästet kan lossas. Vid återmontering låses den med LocTite - Medel.
 
-Lossa aldrig vare sig denna Bussning eller
+kv Lossa aldrig vare sig denna Bussning eller
 den skruv som är limmad mot den.
 
 Bussningen är dragen med korsgäng och
+
 permanentlimmad på plats.
 
 Plats för egna anteckningar:
 
 66
 
+a .” .”
 s Söderström - HERKULES 1934
-MprMrsn Rak 16-Cylinder
+Port Rak 16-Cylinder
 
 Motorns ingående delar
 
@@ -2010,12 +2083,12 @@ Vattenpump - Ingående detaljer:
 . Spårkullager 6205 D25/52x15 Momentum AB
 
 . Remskiva Enligt Volvo original på vevaxel /Utv. 1:1
-. Kilrem OO
+. Kilrem KOOOKKKK
 
 67
 
-est Söderström - HERKULES 1934
-MPR Rak 16-Cylinder
+- Söderström - HERKULES 1934
+MR Rak 16-Cylinder
 
 Motorns ingående delar
 
@@ -2033,15 +2106,12 @@ Antal skovlar 6 st
 Area per skovel, ca 5,4 cm2
 
 17mm
-| Ve
-
-Skovelhjul
 
 Vattenpump
 
 68
 
-lör
+ll
 
 UR
 
@@ -2098,8 +2168,8 @@ ca 615 mm
 
 ca 39 kg
 
-Söderström - HERKULES 1934
-MPR Rak 16-Cylinder
+» Söderström - HERKULES 1934
+MR Rak 16-Cylinder
 
 Motorns ingående delar
 
@@ -2139,8 +2209,8 @@ mfl.
 
 70
 
-Söderström - HERKULES 1934
-Rak 16-Cylinder
+s Söderström - HERKULES 1934
+Mrs Rak 16-Cylinder
 
 Motorns ingående delar
 
@@ -2183,7 +2253,8 @@ Gänga 5/8” - 18 UNF
 
 71
 
-pos Söderström - HERKULES 1934
+$$
+= Söderström - HERKULES 1934
 
 Rak 16-Cylinder
 Motorns ingående delar
@@ -2220,9 +2291,10 @@ med gängtejp och drag därefter fast Lås-/Tätmuttern.
 respektive platser. Fäst dem med några gängor.
 
 72
+$$
 
 Söderström - HERKULES 1934
-MPR Rak 16-Cylinder
+MR Rak 16-Cylinder
 
 Motorns ingående delar
 
@@ -2232,6 +2304,8 @@ den korta skruven strax intill.
 
 Fortsätt med de långa samt korta skruvarna i övriga hål. Skruva dem i
 ordningen B, C, D.
+
+| Åtdragningsmoment för skruvar vid Thermostathus 2,2kpm (22Nm) |
 
 73
 
@@ -2243,14 +2317,14 @@ Motorns ingående delar
 Eftersom Herkules 1934 har en ansenlig längd, har det nödgats att förse
 den med ett extraordinärt Expansionskärl. Den kylare som användes klarar
 ej något övertryck, varför ett kärl med en volym som...
-KIKKKKKKKKKKKKKKKKK
+KIKKKKKKKKKKKKKKNKK
 
 74
 
-ll
+lör
 
 Söderström - HERKULES 1934
-MPR Rak 16-Cylinder
+MR Rak 16-Cylinder
 
 Motorns ingående delar
 
@@ -2263,14 +2337,16 @@ fabrikat. Bytesintervall måste vara maximalt 2 år, enär gjutjärnet i Block
 och Cylinderlock men även det externa rörsystemet, ta skada av rost-
 angrepp. Bla bla...
 
+Bytesintervall för kylarglykol är maximalt 2år.|
+
 5.10.2 Kylvätskebyte, Kontroll - Arbetsordning
 
 Inte klar med det än...
 
 75
 
-po Söderström - HERKULES 1934
-MPR Rak 16-Cylinder
+wu Söderström - HERKULES 1934
+MR Rak 16-Cylinder
 
 Motorns ingående delar
 
@@ -2279,7 +2355,6 @@ För egna anteckningar:
 76
 
 s Söderström - HERKULES 1934
-
 Rak 16-Cylinder
 
 Motorns ingående delar
@@ -2366,7 +2441,7 @@ Anm: Se även bild sidan XXXX
 
 a .” .”
 s Söderström - HERKULES 1934
-MprMrsn Rak 16-Cylinder
+Port Rak 16-Cylinder
 
 Motorns ingående delar
 
@@ -2422,8 +2497,8 @@ Anm: Se även bild sidan XXXX
 
 79
 
-Söderström - HERKULES 1934
-Rak 16-Cylinder
+s Söderström - HERKULES 1934
+Mrs Rak 16-Cylinder
 
 Motorns ingående delar
 
@@ -2434,17 +2509,15 @@ Motorns ingående delar
 19.
 
 Backventiler: Via Backventiler tillses att oljan icke passerar tillbaka
-via mycker kän anlednir en vara skog Vid BuCkver Via problem med
-, varvid en
-
+via Tryckoljepumparna, respektive Förtryckspumpen. Vid problem med
+oljetrycket kan anledningen vara läckage vid Backventilerna , varvid en
 översyn måste ske. Ny O-ring finnes såsom reservdel.
 
 Ledningssystem för trycksmörjning kedjor: Via en separatledning
 kopplad direkt efter Tryckoljepumparna smörjs och kyls Kedjorna
 direkt med olja genom Kedjesträckarna. Detta sker genom att utnyttja
-Tryckoljepumparnas överkapacitet.
-
-. Denna ledning smörjer även
+Tryckoljepumparnas överkapacitet. Vid problem med oljetrycket kan
+denna ledning strypas eller stängas helt. Denna ledning smörjer även
 den Kedjedrift som driver den ena av Tryckoljepumparna via en
 rörledning.
 
@@ -2459,10 +2532,8 @@ Byte, Kontroll)
 
 80
 
-ll
-
 Söderström - HERKULES 1934
-MPR Rak 16-Cylinder
+MR Rak 16-Cylinder
 
 Motorns ingående delar
 
@@ -2483,8 +2554,8 @@ LJ /Å
 81
 
 $$
-» Söderström - HERKULES 1934
-MPR Rak 16-Cylinder
+s Söderström - HERKULES 1934
+Mrs Rak 16-Cylinder
 
 Motorns ingående delar
 
@@ -2520,10 +2591,10 @@ SJ
 82
 $$
 
-lf
+lör
 
 Söderström - HERKULES 1934
-MPR Rak 16-Cylinder
+MR Rak 16-Cylinder
 
 Motorns ingående delar
 
@@ -2569,12 +2640,10 @@ Kugghjul
 2,5 - 6 ATÖ
 
 $$
-fört)
+po Söderström - HERKULES 1934
 
 Rak 16-Cylinder
 Motorns ingående delar
-
-Söderström - HERKULES 1934
 
 5.11.4 Returoljepumpar - Förfarande enligt Volvo
 
@@ -2597,6 +2666,15 @@ De nya Bussningarna brotschas efter inpressning
 med en styrningsförsedd brotch. Observera att
 lösa Bussningar utgått på senare utförande.
 
+1. Pumphus
+2. Fjäder för reducerven-
+til
+
+3. Kugghijul
+
+4. Ventilkula
+
+5, Hål för oljerör
 Förlängning av Oljepumpaxel - Kolonn
 
 Bla bla bla
@@ -2606,20 +2684,12 @@ Inte byggt än!
 Bild!
 
 84
-
-Pumphus
-Fjäder för reducerven-
-til
-
-Kugghijul
-Ventilkula
-Hål för oljerör
 $$
 
-för of
+fr of
 
 Söderström - HERKULES 1934
-MPR Rak 16-Cylinder
+MR Rak 16-Cylinder
 
 Motorns ingående delar
 
@@ -2629,10 +2699,10 @@ Inte byggt än!
 
 85
 
-för. dd
+för. dl
 
 Söderström - HERKULES 1934
-MPR Rak 16-Cylinder
+MR Rak 16-Cylinder
 
 Motorns ingående delar
 
@@ -2651,8 +2721,10 @@ L-22x22
 
 86
 
+lf
+
 Söderström - HERKULES 1934
-MPR Rak 16-Cylinder
+MR Rak 16-Cylinder
 
 Motorns ingående delar
 
@@ -2672,6 +2744,7 @@ Skjutventiler - Vid Elektrisk förtryckspump
 87
 
 Söderström - HERKULES 1934
+
 Rak 16-Cylinder
 Motorns ingående delar
 
@@ -2697,10 +2770,8 @@ tillverkats.
 
 88
 
-fr oo
-
-Söderström - HERKULES 1934
-MPR Rak 16-Cylinder
+wu Söderström - HERKULES 1934
+MR Rak 16-Cylinder
 
 Motorns ingående delar
 
@@ -2716,7 +2787,7 @@ På den här sidan
 itter Returfilti Ej
 ned i bild) ren (Ej Oljekanal mot Returfilterhållare
 
-ra
+a
 
 FIXA B/ E BILD
 
@@ -2724,10 +2795,8 @@ Slanganslutningar från respektive oljefack
 
 89
 
-för
-
-Söderström - HERKULES 1934
-MPR Rak 16-Cylinder
+et Söderström - HERKULES 1934
+MR Rak 16-Cylinder
 
 Motorns ingående delar
 
@@ -2740,8 +2809,8 @@ MER TEXT
 
 90
 
-ee Söderström - HERKULES 1934
-MPR Rak 16-Cylinder
+est Söderström - HERKULES 1934
+MR Rak 16-Cylinder
 
 Motorns ingående delar
 
@@ -2751,8 +2820,9 @@ MER TEXT
 
 91
 
-Söderström - HERKULES 1934
-Rak 16-Cylinder
+lytt Söderström - HERKULES 1934
+MR Rak 16-Cylinder
+
 Motorns ingående delar
 
 5.11.12 Avluftningsstank
@@ -2771,8 +2841,8 @@ MER TEXT
 
 93
 
-uu Söderström - HERKULES 1934
-MPR Rak 16-Cylinder
+wu Söderström - HERKULES 1934
+MR Rak 16-Cylinder
 
 Motorns ingående delar
 
@@ -2784,11 +2854,9 @@ Not there yet!
 
 94
 
-rf
-
 Söderström - HERKULES 1934
-MPR Rak 16-Cylinder
 
+Rak 16-Cylinder
 Motorns ingående delar
 
 5.11.15 Tryckpumpar - Allmän information
@@ -2814,8 +2882,9 @@ Oljepumpar - Specifikation
 
 95
 
-Söderström - HERKULES 1934
-Rak 16-Cylinder
+lytt Söderström - HERKULES 1934
+MR Rak 16-Cylinder
+
 Motorns ingående delar
 
 Tryckoljepumpar - Fördelningslåda
@@ -2829,10 +2898,10 @@ Tryckoljepumpar - Simplex kedjedrivning.
 
 96
 
-fö dl
+för. dl
 
 Söderström - HERKULES 1934
-MPR Rak 16-Cylinder
+MR Rak 16-Cylinder
 
 Motorns ingående delar
 
@@ -2852,12 +2921,12 @@ Fördelningslåda - Ingående detaljer:
 . Kedja Raklänk 3/8” Translev
 .  Kedjelås Nitbart 3/8" Translev
 . Lager SKF Ö30/72 x 19 Tools Momentum
-« Spännelement  ETP 35/47 ETP-Transmission
+« Spännelement ETP Ö35/47 ETP-Transmission
 
 97
 
-po Söderström - HERKULES 1934
-MPR Rak 16-Cylinder
+wu Söderström - HERKULES 1934
+MR Rak 16-Cylinder
 
 Motorns ingående delar
 
@@ -2865,7 +2934,7 @@ För egna anteckningar:
 
 98
 
-wu Söderström - HERKULES 1934
+pos Söderström - HERKULES 1934
 
 Rak 16-Cylinder
 Motorns ingående delar
@@ -2911,7 +2980,8 @@ oljan ut till motorns smörjställen.
 
 99
 
-Pet Söderström - HERKULES 1934
+oe Söderström - HERKULES 1934
+
 Rak 16-Cylinder
 Motorns ingående delar
 
@@ -2920,19 +2990,15 @@ Oljerenarcyklon - Beskrivning
 Centrifug-
 kapsling
 
-Mellandel
-
-TA
-
-Grovsil
-
-PA
-
-AG > 22 AZ
-
-Ad
-
+Mellandel |
+Mm
+. )
+Grovsil AR Zz
+; ft 5 Sr 9
 Rotor Glidlager Pinnskruv
+
+OBSERVERA! De två muttrarna som håller Rotorlocket skall dragas ett
+halvt varv efter att de ansatts mot locket med fingerkraft.
 
 Fler bilder
 
