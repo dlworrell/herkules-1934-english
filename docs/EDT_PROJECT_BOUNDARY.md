@@ -38,7 +38,7 @@ Generated files must not be written into `source/english`. That directory is res
 Generated EDT pilot activity belongs under `output/` and `reports/`:
 
 ```text
-output/pilot/edom
+output/pilot/Manual-HERKULES-2015-10-16-1/edom
 output/pilot/markdown
 output/pilot/html
 reports/pilot
@@ -47,10 +47,10 @@ reports/pilot
 Current pilot outputs are expected at:
 
 ```text
-reports/pilot/import-report.json
-output/pilot/edom/canonical-document.edom.json
-output/pilot/markdown/herkules-pilot.md
-output/pilot/html/herkules-pilot.html
+reports/pilot/Manual-HERKULES-2015-10-16-1/import-report.json
+output/pilot/Manual-HERKULES-2015-10-16-1/edom/canonical-document.edom.json
+output/pilot/markdown/Manual-HERKULES-2015-10-16-1.md
+output/pilot/html/Manual-HERKULES-2015-10-16-1.html
 reports/pilot/pilot-status.json
 ```
 

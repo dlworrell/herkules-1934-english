@@ -39,6 +39,13 @@ jobs:
       - name: Check EDT dependency
         run: make edt-check
 
+      - name: Run unit tests
+        run: make test
+
+      # Before the pilot, which rewrites the import that the chapter is built from.
+      - name: Check the retained chapter report
+        run: make chapter-check
+
       - name: Run EDT pilot smoke test
         run: make edt-pilot
 

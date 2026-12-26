@@ -1,4 +1,4 @@
-.PHONY: build check indexes glossary pandoc all edt-check edt-pilot edt-pilot-check edt-report edt-html
+.PHONY: build check indexes glossary pandoc all edt-check edt-pilot edt-pilot-check edt-report edt-html chapter-check chapter-report test
 
 build:
 	python3 build/scripts/build.py
@@ -30,6 +30,15 @@ edt-report: edt-pilot
 	@echo "EDT pilot status: reports/pilot/pilot-status.json"
 
 edt-html: edt-pilot
-	@echo "EDT pilot HTML: output/pilot/html/herkules-pilot.html"
+	@echo "EDT pilot HTML: output/pilot/html/"
+
+chapter-check:
+	python3 build/scripts/check_chapter.py edt/chapters/02-general-information.json
+
+chapter-report:
+	python3 build/scripts/check_chapter.py edt/chapters/02-general-information.json --write
+
+test:
+	python3 -m unittest discover -s tests -v
 
 all: check build indexes glossary pandoc
