@@ -86,6 +86,21 @@ class ChapterTest(unittest.TestCase):
             with self.subTest(check=check):
                 self.assertEqual({check}, self.failures(**change))
 
+    def test_a_term_split_at_the_end_of_a_line_is_read(self):
+        for text in ("atmosfär-övertryck", "Atmosfär-\növertryck", "atmos-\nfär-övertryck"):
+            with self.subTest(text=text):
+                self.assertTrue(chapter.was_read("atmosfär-övertryck", text))
+        self.assertFalse(chapter.was_read("atmosfär-övertryck", "atmosfär\növertryck"))
+
+    def test_a_definition_outside_the_repository_is_refused_before_the_build(self):
+        with tempfile.TemporaryDirectory() as folder, mock.patch.object(chapter, "make_report") as build, \
+                contextlib.redirect_stderr(io.StringIO()) as errors:
+            outside = Path(folder) / "c.json"
+            outside.write_text('{"slug": "c"}', encoding="utf-8")
+            self.assertEqual(2, chapter.main([str(outside)]))
+        build.assert_not_called()
+        self.assertIn("is not in this repository", errors.getvalue())
+
     def test_a_missing_page_is_refused(self):
         with self.assertRaisesRegex(chapter.ChapterError, "every page from 1 to 3"):
             chapter.select_pages(document(node(1, "a"), node(3, "c")), 1, 3)
