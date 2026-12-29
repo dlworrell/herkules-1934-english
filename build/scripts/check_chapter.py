@@ -131,6 +131,11 @@ def finding(area: str, check: str, passed: bool, detail: str) -> dict[str, str]:
     return {"area": area, "check": check, "result": "passed" if passed else "failed", "detail": detail}
 
 
+def was_read(stem: str, text: str) -> bool:
+    """A hyphen at the end of a line may split a word or belong to the term, so try both."""
+    return any(stem in text.lower().replace("-\n", joint) for joint in ("", "-"))
+
+
 def find_problems(definition: dict, chapter: dict, work: Path) -> list[dict[str, str]]:
     html = Page((work / "output" / "book.html").read_text(encoding="utf-8"))
     text = "\n".join(node["text"] for node in chapter["root"]["children"])
@@ -143,9 +148,7 @@ def find_problems(definition: dict, chapter: dict, work: Path) -> list[dict[str,
 
     with (ROOT / "reference" / "glossary" / "terms.csv").open(encoding="utf-8", newline="") as handle:
         glossary = [row["swedish"].lower() for row in csv.DictReader(handle)]
-    # Words split at the end of a line are joined before the search.
-    running = text.lower().replace("-\n", "")
-    unread_terms = [term for term, stem in definition["terms"].items() if stem not in running]
+    unread_terms = [term for term, stem in definition["terms"].items() if not was_read(stem, text)]
     undefined = [term for term, stem in definition["terms"].items() if not any(entry.startswith(stem) for entry in glossary)]
     not_mathematics = [node["source_regions"][0]["page"] for node in chapter["root"]["children"] if node["kind"] == "equation"]
     quality = json.loads((work / "reports" / "document" / "quality.json").read_text(encoding="utf-8"))
@@ -235,6 +238,8 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
     path = args.definition.resolve()
     try:
+        if not path.is_relative_to(ROOT):
+            raise ChapterError(f"{args.definition} is not in this repository")
         definition = json.loads(path.read_text(encoding="utf-8"))
         report = make_report(definition)
     except (ChapterError, OSError, KeyError, ValueError) as error:

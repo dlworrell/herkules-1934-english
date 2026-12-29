@@ -50,4 +50,4 @@ Step 8 complete: GitHub Actions CI now runs legacy checks, verifies the EDT depe
 
 The runner reads the source manual at `source/original/Manual-HERKULES-2015-10-16-1.pdf` and writes pilot status to `reports/pilot/pilot-status.json`. Without a source PDF, `make edt-pilot` stops before it writes anything.
 
-No existing content has been moved yet.
+The source manual is the only existing content that has been moved.
